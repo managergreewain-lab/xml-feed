@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 03:02">
+<yml_catalog date="2026-11-30 06:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -7181,7 +7181,7 @@
     <offer id="16699" available="false">
       <vendorCode>000016699</vendorCode>
       <categoryId>44</categoryId>
-      <price>9050</price>
+      <price>8750</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux MILANO GLM-0007</name>
@@ -10122,7 +10122,7 @@
     <offer id="18474" available="false">
       <vendorCode>000018474</vendorCode>
       <categoryId>44</categoryId>
-      <price>7795</price>
+      <price>7425</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux Termostatic Q GLM-0041T</name>
@@ -13729,7 +13729,7 @@
     <offer id="20073" available="false">
       <vendorCode>000020073</vendorCode>
       <categoryId>44</categoryId>
-      <price>9215</price>
+      <price>8980</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux Termostatic Q VAN-GLQ-0041T</name>
@@ -18791,7 +18791,7 @@
     <offer id="21906" available="false">
       <vendorCode>000021906</vendorCode>
       <categoryId>44</categoryId>
-      <price>4160</price>
+      <price>3895</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux ALPEN SBT1-SQ-05-304</name>
@@ -20063,7 +20063,7 @@
     <offer id="22020" available="true">
       <vendorCode>000022020</vendorCode>
       <categoryId>44</categoryId>
-      <price>7025</price>
+      <price>6690</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux GLM-205-SMART</name>
@@ -20094,7 +20094,7 @@
     <offer id="22021" available="false">
       <vendorCode>000022021</vendorCode>
       <categoryId>44</categoryId>
-      <price>10305</price>
+      <price>9720</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux GLM-405-BB-TT-SMART</name>
@@ -20126,7 +20126,7 @@
     <offer id="22022" available="false">
       <vendorCode>000022022</vendorCode>
       <categoryId>44</categoryId>
-      <price>10305</price>
+      <price>9720</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux GLM-405-TT-SMART</name>
@@ -23264,7 +23264,7 @@
     <offer id="23326" available="false">
       <vendorCode>000023326</vendorCode>
       <categoryId>44</categoryId>
-      <price>8205</price>
+      <price>7680</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux SMART GLM-305L-BB</name>
@@ -31722,7 +31722,7 @@
     <offer id="31787" available="false">
       <vendorCode>000031787</vendorCode>
       <categoryId>44</categoryId>
-      <price>4845</price>
+      <price>4700</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux BETTA  GLBE-2002</name>
@@ -31756,7 +31756,7 @@
     <offer id="31789" available="true">
       <vendorCode>000031789</vendorCode>
       <categoryId>44</categoryId>
-      <price>5090</price>
+      <price>4700</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux GAMMA  GLGM-3002</name>
@@ -31788,7 +31788,7 @@
     <offer id="31790" available="true">
       <vendorCode>000031790</vendorCode>
       <categoryId>44</categoryId>
-      <price>5485</price>
+      <price>5190</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux TURIN  GLTU-0550</name>
@@ -32023,7 +32023,7 @@
     <offer id="31849" available="true">
       <vendorCode>000031849</vendorCode>
       <categoryId>44</categoryId>
-      <price>7025</price>
+      <price>6690</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux PIANO GLPN-205-SMART</name>
@@ -32392,7 +32392,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова система Globus Lux LAGUNA GLA-0002NE</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>7</stock_quantity>
       <description><![CDATA[Душова система Globus Lux GLA-0002NE LAGUNA, з поворотнім виливом латунь. EURO<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпуси виготовлені з латуні з вмістом міді не менше 70%<br><br>Компанія займається виробництвом: якісних змішувачів, душових систем і шлангів для душа а також різноманітних товарів для кухні і ванної кімнати.<br>Продукція ТМ «Globus Lux» вважається однією з найбезпечніших, надійних і простих в обслуговуванні і поставляється в багато країн світу.<br>Сучасне високоточне обладнання, ретельний контроль якості, використання європейських комплектуючих, якісних матеріалів (латунь, нержавіюча сталь SUS 304), а також помірна ціна - все це разом дозволило компанії завоювати себе одне з провідних місць на світовому ринку.<br>У Деяких моделях змішувачів ТМ «Globus Lux» використовуються ексклюзивні картриджі торгівельної марки ″Sedal″ (Іспанія), які витримують гідравлічний тиск до 4 МРА, а працездатність зберігається при 1 млн. Циклов включення і виключення навіть при змінних тиску води.<br>Змішувачі виробництва ТМ «Globus Lux» вигідно відрізняються від своїх конкурентів низку незаперечних переваг: використання якісної латуні або нержавіючої сталі, якісне хромоване напилення, посилені гайки і ручки.<br>Кожен може знайти в ТМ «Globus Lux» для себе той дизайн і комплектацію, яка потрібна саме йому і саме сьогодні.<br>Купуючи товари ТМ «Globus Lux» ви можете довгий час НЕ замислюватися над сантехнікою в будинку, так як навіть через роки змішувачі та душові стійки «Globus Lux» будуть виглядати сучасно і якісно.<br><br><br>Вага брутто: 5,33 кг<br>Вага нетто: 4,13 кг<br>Розмір упаковки ВхШхГ: 13х70х31 см]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/32097/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/32097/2.jpeg</picture>
