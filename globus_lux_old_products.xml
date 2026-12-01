@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 05:37">
+<yml_catalog date="2026-12-01 07:37">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -100,14 +100,14 @@
       <name>Змішувач гігієнічний Globus Lux  GLN-6-Graphit-106MIX</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="55149333" available="true">
+    <offer id="55149333" available="false">
       <id>55149333</id>
       <vendorCode>000022953</vendorCode>
       <categoryId>2718126</categoryId>
       <price>2020</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний Globus Lux ALPEN SBT-6BB-106MIX</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="55149361" available="true">
       <id>55149361</id>
@@ -937,14 +937,14 @@
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203L</name>
       <stock_quantity>10</stock_quantity>
     </offer>
-    <offer id="52102555" available="true">
+    <offer id="52102555" available="false">
       <id>52102555</id>
       <vendorCode>000019183</vendorCode>
       <categoryId>2712456</categoryId>
       <price>810</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203S</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="52102567" available="true">
       <id>52102567</id>
@@ -1736,7 +1736,7 @@
       <price>511</price>
       <currencyId>UAH</currencyId>
       <name>Дозатор рідкого мила Globus Lux BS8433 чорний матовий SUS304</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="60309012" available="true">
       <id>60309012</id>
@@ -2098,14 +2098,14 @@
       <name>Змішувач для біде Globus Lux ALPEN SBT1-106</name>
       <stock_quantity>4</stock_quantity>
     </offer>
-    <offer id="55482553" available="true">
+    <offer id="55482553" available="false">
       <id>55482553</id>
       <vendorCode>000008762</vendorCode>
       <categoryId>2902452</categoryId>
       <price>1995</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде Globus Lux QUEENSLAND GLQU-106</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="55491002" available="true">
       <id>55491002</id>
