@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 13:39">
+<yml_catalog date="2026-12-01 14:35">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -350,7 +350,7 @@
       <price>6645</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux SICILIA VAN-SBQ-SH-04-BB</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="64316516" available="true">
       <id>64316516</id>
@@ -1331,7 +1331,7 @@
       <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203L</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="59569113" available="true">
       <id>59569113</id>
@@ -1493,7 +1493,7 @@
       <price>1220</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SBR</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="64288985" available="true">
       <id>64288985</id>
@@ -2618,7 +2618,7 @@
       <price>2315</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux WIEN SBT2-102N</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="57127029" available="true">
       <id>57127029</id>
@@ -2708,7 +2708,7 @@
       <price>2245</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux WIEN SBT2-208</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="57648437" available="true">
       <id>57648437</id>
