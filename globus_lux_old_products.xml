@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 08:34">
+<yml_catalog date="2026-12-02 09:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -415,14 +415,14 @@
       <name>Душова система вбудована TOPAZ ODISS TO 08115-H13-BL</name>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="64318042" available="true">
+    <offer id="64318042" available="false">
       <id>64318042</id>
       <vendorCode>000021367</vendorCode>
       <categoryId>2718126</categoryId>
       <price>24495</price>
       <currencyId>UAH</currencyId>
       <name>Душова система вбудована TOPAZ ODISS TO 08115-H13</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="64318058" available="true">
       <id>64318058</id>
@@ -2006,7 +2006,7 @@
       <price>399</price>
       <currencyId>UAH</currencyId>
       <name>Планка з гачками Globus Lux SQ 9435-3 SUS304</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="60305764" available="true">
       <id>60305764</id>
@@ -3083,7 +3083,7 @@
       <categoryId>7192312</categoryId>
       <price>29070</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="69694062" available="false">
       <id>69694062</id>
