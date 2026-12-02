@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 06:02">
+<yml_catalog date="2026-12-02 08:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -12551,14 +12551,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.001000</param>
     </offer>
-    <offer id="19471" available="true">
+    <offer id="19471" available="false">
       <vendorCode>000019471</vendorCode>
       <categoryId>30</categoryId>
       <price>568</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Мильниця Globus Lux SQ 9424 SUS304</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>0</stock_quantity>
       <description><![CDATA[Мильниця металева Globus Lux SQ9424<br>Країна виробник товару - Китай<br>Тип товару - Аксесуари для ванної кімнати<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - нержавіюча сталь (SUS 304)<br>Колір виробу - нержавіюча сталь<br>Комплектація:<br>- Монтажні елементи<br>- Мильниця<br>Габарити упаковки (ВхШхГ): 13.5 х 7.5 х 15.5 см<br>Габарити (ШхВ): 13 х 5.3 см<br>Вага в упаковці - 0.335 кг<br>Вага - 0.28 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника<br><br>Сантехніка ТМ «Globus Lux» - це німецька якість перевірена роками і завжди великий вибір продукції.<br>Компанія займається виробництвом: якісних змішувачів, душових систем і шлангів для душа а також різноманітних товарів для кухні і ванної кімнати. Сучасне високоточне обладнання, ретельний контроль якості, використання європейських комплектуючих, якісних матеріалів (латунь, нержавіюча сталь SUS 304) а також помірна ціна - все це разом дозволило компанії завоювати собі одне з провідних місць на світовому ринку.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/19471/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/19471/2.jpeg</picture>
