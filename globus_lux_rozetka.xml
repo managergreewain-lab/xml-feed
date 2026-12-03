@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 11:02">
+<yml_catalog date="2026-12-03 13:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -120,14 +120,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.002000</param>
     </offer>
-    <offer id="1142" available="true">
+    <offer id="1142" available="false">
       <vendorCode>000001142</vendorCode>
       <categoryId>30</categoryId>
       <price>486</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Йоржик настінний Globus Lux RM1901</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>0</stock_quantity>
       <description><![CDATA[RM 1901 Йоржик настінний Стекло Мат. Globus Lux<br>Тип - Йоржики<br>Тип установки - Настінний (підвісний)<br>Матеріал вироби:<br>- Колба: скло<br>- Фурнітура і ручка: латунь<br>Колір вироби - Матове скло / Хром<br>Габарити (ШхВ): 12 х 34 см<br>Вага - 0.64 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/1142/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/1142/2.jpeg</picture>
@@ -6160,7 +6160,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Монокран Globus Lux ALPEN SUS-002M</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>7</stock_quantity>
       <description><![CDATA[Монокран для мийки Globus Lux SUS-002M SUS304 монокран<br>Вид монтажу: Врізний<br>Вид змішувача: Одноважільній<br>Підключення до водопроводу<br>Матеріал: Нержавіюча сталь<br>Колір виробу: Нержавіюча сталь<br>Додаткові характеристики:<br>- Монтаж на один отвір<br>- Металевий, бічній важіль<br>- Система Швидкого монтажу<br>комплектація:<br>- монокран<br>- Кріплення для змішувача - гайка<br>Картридж SC-002MB- перемикач для монокрана SUS-002<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/15054/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/15054/2.jpeg</picture>
@@ -17028,14 +17028,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.000000</param>
     </offer>
-    <offer id="21233" available="true">
+    <offer id="21233" available="false">
       <vendorCode>000021233</vendorCode>
       <categoryId>30</categoryId>
       <price>1330</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Тримач туалетного паперу TOPAZ TКВ 9926</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>0</stock_quantity>
       <description><![CDATA[Тримач туалетного паперу TOPAZ TКВ 9926<br>Місткість тримача (рулон) - 1 шт<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - Латунь<br>Колір виробу - Хром<br>Комплектація:<br>- Закритий держатель<br>- Монтажні елементи<br>Габарити упаковки ВхГхШ: 17.5 х13 х 8.5 см<br>Вага нетто: 400г<br>Вага брутто: 470г<br>Габарити (ШхВхГ): 142 х 140 х 61 мм<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/21233/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/21233/2.jpeg</picture>
