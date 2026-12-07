@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 09:02">
+<yml_catalog date="2026-12-07 11:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -120,14 +120,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.002000</param>
     </offer>
-    <offer id="1142" available="false">
+    <offer id="1142" available="true">
       <vendorCode>000001142</vendorCode>
       <categoryId>30</categoryId>
       <price>486</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Йоржик настінний Globus Lux RM1901</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>9</stock_quantity>
       <description><![CDATA[RM 1901 Йоржик настінний Стекло Мат. Globus Lux<br>Тип - Йоржики<br>Тип установки - Настінний (підвісний)<br>Матеріал вироби:<br>- Колба: скло<br>- Фурнітура і ручка: латунь<br>Колір вироби - Матове скло / Хром<br>Габарити (ШхВ): 12 х 34 см<br>Вага - 0.64 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/1142/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/1142/2.jpeg</picture>
@@ -2133,7 +2133,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для кухні Globus Lux Solly GLSO-0103</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Змішувач SOLLY GLSO-0103 для кухні Globus Lux<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Комплектуючі іменитих виробників-аератори Neoperl, картриджі Sedal<br>7 Корпус виготовлений з латуні з вмістом міді не менше 70%<br>Комплектація:<br>Змішувач латунний<br>Шланг М10 * 1 / 2″-2шт<br>Тип кріплення -шпилькі]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/9353/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/9353/2.jpeg</picture>
@@ -4411,14 +4411,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.002000</param>
     </offer>
-    <offer id="14260" available="true">
+    <offer id="14260" available="false">
       <vendorCode>000014260</vendorCode>
       <categoryId>62</categoryId>
       <price>311</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-120 хром 120см посилений рухома гайка, Blister</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>0</stock_quantity>
       <description><![CDATA[Шланг душовий Topaz TSH-6004-120 см<br>Довжина - 120 см<br>Підключення - 1/2″ x 1/2″<br>Особливості:<br>- Тиск 0,7Mpa<br>- Обертання  360 °<br>- Нержавіюча сталь<br>- Антибактеріальне покриття<br>Матеріал - нержавіюча сталь / EPDM<br>Колір - Хром<br>Вага - 0.31 кг<br>Виробник - Польща]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/14260/1.jpeg</picture>
       <param name="Країна походження"></param>
@@ -6160,7 +6160,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Монокран Globus Lux ALPEN SUS-002M</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Монокран для мийки Globus Lux SUS-002M SUS304 монокран<br>Вид монтажу: Врізний<br>Вид змішувача: Одноважільній<br>Підключення до водопроводу<br>Матеріал: Нержавіюча сталь<br>Колір виробу: Нержавіюча сталь<br>Додаткові характеристики:<br>- Монтаж на один отвір<br>- Металевий, бічній важіль<br>- Система Швидкого монтажу<br>комплектація:<br>- монокран<br>- Кріплення для змішувача - гайка<br>Картридж SC-002MB- перемикач для монокрана SUS-002<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/15054/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/15054/2.jpeg</picture>
@@ -6800,7 +6800,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для ванни Globus Lux ALPEN SBT1-208</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
       <description><![CDATA[Змішувач для ванни Globus Lux ALPEN SBT1-208, SUS304<br><br>Переваги моделей змішувачів Globus Lux з нержавійки:<br>1. Корпус моделей виготовлений з харчової нержавіючої сталі SUS304<br>2. Довговічність і безвідмовність в експлуатації<br>3. Елегантність форм, міцність і надійність<br>4. Висока функціональність<br>5. Використання якісних екологічно чистих матеріалів<br>6. Інноваційні технології виробництва<br><br>Комплектація:<br>Змішувач з нержавійки<br>Шланг для душа<br>Лійка для душу<br>Кріплення для душової лійки<br>Євро-перемикач<br>Довжина гусака-350мм<br>ексцентрики<br>декоративні чаші]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/16094/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/16094/2.jpeg</picture>
@@ -7638,7 +7638,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Монокран Globus Lux ALPEN SUS-004SN</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
       <description><![CDATA[Монокран Globus Lux SUS-004SN SUS304 чорний гофрогусак<br>Вид монтажу: врізний<br>Вид змішувача: Одноважільний<br>Габарити (ВхГ): 32 х 23.5 см<br>Тип виливу: поворотний, гнучкий гофровилив<br>Довжина виливу: 20 см<br>Висота виливу: 13.8 см<br>Матеріал: Нержавіюча сталь<br>Колір виробу: Нержавіюча сталь, чорний гофрогусак<br>Вага в упаковці: 0.96 кг<br>Вага: 0.78 кг<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/17520/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/17520/2.jpeg</picture>
@@ -13501,7 +13501,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203SBR</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
       <description><![CDATA[Змішувач для кухні Globus Lux ALPEN SUS-203SBR  SUS304 коричневий гофрогусак<br><br>Переваги моделей змішувачів Globus Lux з нержавійки:<br>1. Корпус моделей виготовлений з харчової нержавіючої сталі SUS304<br>2. Довговічність і безвідмовність в експлуатації<br>3. Елегантність форм, міцність і надійність<br>4. Висока функціональність<br>5. Використання якісних екологічно чистих матеріалів<br>6. Інноваційні технології виробництва<br><br>Комплектація:<br>Змішувач з нержавійки<br>Шланги для змішувача Globus Lux  М10х1/2″ 0,5м. АНТИКОРОЗІЯ (  ПАРА)<br>Кріплення для змішувача - гайка з нержавійки]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/20056/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/20056/2.jpeg</picture>
@@ -17028,14 +17028,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.000000</param>
     </offer>
-    <offer id="21233" available="false">
+    <offer id="21233" available="true">
       <vendorCode>000021233</vendorCode>
       <categoryId>30</categoryId>
       <price>1330</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Тримач туалетного паперу TOPAZ TКВ 9926</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Тримач туалетного паперу TOPAZ TКВ 9926<br>Місткість тримача (рулон) - 1 шт<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - Латунь<br>Колір виробу - Хром<br>Комплектація:<br>- Закритий держатель<br>- Монтажні елементи<br>Габарити упаковки ВхГхШ: 17.5 х13 х 8.5 см<br>Вага нетто: 400г<br>Вага брутто: 470г<br>Габарити (ШхВхГ): 142 х 140 х 61 мм<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/21233/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/21233/2.jpeg</picture>
@@ -24710,7 +24710,7 @@
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка Topaz NF-R2222T-00-WHITE</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
       <description><![CDATA[Душова лійка Topaz NF-R2222T-00-WHITE Тропик D=220мм,Хром-Біла, Пласт.,в коробці<br>Матеріал - Пластик<br>Колір - Хром/ Білий<br>Кількість типів струї - 3<br>Діаметр лійки - 220мм<br><br>Країна виробник - Китай<br><br>Душові лійки ТМ Topaz   — це довговічність, відома  якість, новітні технології та можливість створити зручну ванну кімнату.  Вони дозволять легко оновити вашу ванну кімнату і насолоджуватися душовими процедурами в новій якості.<br>Душові лійки ТМ Topaz відрізняються функціональністю та простотою застосування.  Матеріали, які використовуються для виробництва душових лійок мають  високу якість, що гарантуює надійну роботу протягом багатьох років.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/25164/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/25164/2.jpeg</picture>
@@ -31375,7 +31375,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для ванни Globus Lux KUBUS SKU-102N</name>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
       <description><![CDATA[Змішувач для ванни Globus Lux KUBUS SKU-102N EВРО  Квадро Нержавійка_Комплект<br><br>Переваги моделей змішувачів Globus Lux з нержавійки:<br>1. Корпус моделей виготовлений з харчової нержавіючої сталі SUS304<br>2. Довговічність і безвідмовність в експлуатації<br>3. Елегантність форм, міцність і надійність<br>4. Висока функціональність<br>5. Використання якісних екологічно чистих матеріалів<br>6. Інноваційні технології виробництва<br><br>Комплектація:<br>Змішувач з нержавійки<br>Шланг для душа<br>Лійка для душу<br>Кріплення для душової лійки<br>Євро-перемикач<br>ексцентрики<br>декоративні чаші]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/31654/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/31654/2.jpeg</picture>
