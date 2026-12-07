@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 09:34">
+<yml_catalog date="2026-12-07 11:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -37,14 +37,14 @@
       <name>Змішувач гігієнічний Globus Lux  GLN-2-106MIX</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="52145688" available="true">
+    <offer id="52145688" available="false">
       <id>52145688</id>
       <vendorCode>000020809</vendorCode>
       <categoryId>2718126</categoryId>
       <price>1035</price>
       <currencyId>UAH</currencyId>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH77-BL</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="52149829" available="true">
       <id>52149829</id>
@@ -1007,7 +1007,7 @@
       <price>1220</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203SBR</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="52102900" available="true">
       <id>52102900</id>
@@ -2249,7 +2249,7 @@
       <price>2200</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux ALPEN SBT1-208</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="52771396" available="false">
       <id>52771396</id>
