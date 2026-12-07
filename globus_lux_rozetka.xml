@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 07:02">
+<yml_catalog date="2026-12-07 08:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -337,14 +337,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.001000</param>
     </offer>
-    <offer id="1682" available="false">
+    <offer id="1682" available="true">
       <vendorCode>000001682</vendorCode>
       <categoryId>11</categoryId>
       <price>1355</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для умивальника Globus Lux CLINIC GLCA-1011</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Змішувач для умивальника GCA-1011-CLINIC ліктьовий<br>Призначений для використання в медичних установах<br><br>Переваги змішувачів Globus Lux:<br>1. Довговічність і безвідмовність в експлуатації<br>2. Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 .Використання якісних екологічно чистих матеріалів<br>5 .Інноваційні технології виробництва<br>6. Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>Змішувач латунний<br>Шланг М10х1/2″ - 2 шт<br>Кріплення для змішувача ″шпильки″<br><br>Розмір упаковки ВхШхГ:8х13х25<br>Вага нетто: 0,86 кг<br>Вага брутто: 1,03 кг]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/1682/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/1682/2.jpeg</picture>
@@ -1276,14 +1276,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.005000</param>
     </offer>
-    <offer id="8758" available="false">
+    <offer id="8758" available="true">
       <vendorCode>000008758</vendorCode>
       <categoryId>11</categoryId>
       <price>1015</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для умивальника Globus Lux QUEENSLAND GLQU-0103M</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Змішувач для раковини Globus Lux QUEENSLAND -GLQU-0103M поворотний вилив 15 см<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпус виготовлений з латуні з вмістом міді не менше 70%<br>7Картридж Sedal<br><br>Комплектація:<br>Змішувач латунний<br>Шланг М10 * 1/2″-2шт<br>Кріплення для змішувача ″шпильки″]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/8758/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/8758/2.jpeg</picture>
@@ -20818,7 +20818,7 @@
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова стійка TOPAZ ODISS TO-18107-00</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>4</stock_quantity>
       <description><![CDATA[Душова стійка TOPAZ ODISS TO-18107-00<br>Матеріал: латунь<br>Покриття: хром]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/22525/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/22525/2.jpeg</picture>
@@ -31165,7 +31165,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для кухні Globus Lux KUBUS SKU-203S-GP</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
       <description><![CDATA[Змішувач для кухні Globus Lux KUBUS SKU-203S-GP боковий Квадро-Нержавійка, Графіт,на гайці<br>Країна-виробник товару - Китай<br>Вид монтажу - Врезной<br>Вид змішувача - Одноважільний<br>Габарити (ВхГ) - 35 x 23 см<br>Тип виливу - Поворотний<br>Висота виливу - 33.5 см<br>Довжина виливу - 18 см<br>Підключення - До водопроводу<br>Діаметр підключення шлангів 1/2 ″<br>Шланги на різьбі звичайні<br>Шланги підключення входять в комплект поставки<br>Матеріал - нержавіюча сталь<br>Колір виробу - Нержавіюча сталь<br>Додаткові характеристики:<br>- Керамічний картридж<br>- Металевий важіль<br>- Монтаж на один отвір<br>- Система швидкого монтажу<br>Вага - 1.42 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника.<br>Комплектація:<br>- Змішувач змішувач з нержавійки<br>- Шланги для змішувача Globus Lux  М10х1/2″ 0,5м. АНТИКОРОЗІЯ (  ПАРА)<br>- Кріплення для змішувача - гайка з нержавійки]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/31567/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/31567/2.jpeg</picture>
@@ -33007,7 +33007,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для умивальника Globus Lux SANREMO GLSN-0401</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>6</stock_quantity>
       <description><![CDATA[Змішувач для умивальника Globus Lux  SANREMO GLSN-0401 латунь на гайці<br><br>Переваги змішувачів Globus Lux:<br>1. Довговічність і безвідмовність в експлуатації<br>2. Елегантність форм, міцність і надійність<br>3. Висока функціональність<br>4. Використання якісних екологічно чистих матеріалів<br>5. Інноваційні технології виробництва<br>6. Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>-змішувач латунний<br>-Шланги М10*1/2″-2шт<br>-Кріплення для змішувача - гайка]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/32543/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/32543/2.jpeg</picture>
