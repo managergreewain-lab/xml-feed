@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 10:34">
+<yml_catalog date="2026-12-08 12:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1691,7 +1691,7 @@
       <price>682</price>
       <currencyId>UAH</currencyId>
       <name>Поличка кутова Globus Lux SS 8499</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="63062557" available="true">
       <id>63062557</id>
@@ -1756,14 +1756,14 @@
       <name>Дозатор рідкого мила Globus Lux SQ 9432 SUS304</name>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="60298146" available="true">
+    <offer id="60298146" available="false">
       <id>60298146</id>
       <vendorCode>000019471</vendorCode>
       <categoryId>3183390</categoryId>
       <price>568</price>
       <currencyId>UAH</currencyId>
       <name>Мильниця Globus Lux SQ 9424 SUS304</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="60298157" available="true">
       <id>60298157</id>
@@ -1871,7 +1871,7 @@
       <price>335</price>
       <currencyId>UAH</currencyId>
       <name>Стакан одинарний Globus Lux SS 8409  SUS304</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="60294798" available="false">
       <id>60294798</id>
@@ -2060,7 +2060,7 @@
       <price>294</price>
       <currencyId>UAH</currencyId>
       <name>Гачок одинарний Globus Lux SQ9411</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60308993" available="false">
       <id>60308993</id>
