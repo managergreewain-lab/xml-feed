@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 21:02">
+<yml_catalog date="2026-12-08 23:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -28734,7 +28734,7 @@
     <offer id="28898" available="false">
       <vendorCode>000028898</vendorCode>
       <categoryId>62</categoryId>
-      <price>277</price>
+      <price>303</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ ЗІП-6111-GR-150</name>
