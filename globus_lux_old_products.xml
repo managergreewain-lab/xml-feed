@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 13:34">
+<yml_catalog date="2026-12-08 15:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -269,7 +269,7 @@
       <price>4680</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux QUEENSLAND GLQU-0077</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="57579234" available="false">
       <id>57579234</id>
@@ -323,7 +323,7 @@
       <price>4670</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux NIAGARA GLN-0005</name>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="64312484" available="true">
       <id>64312484</id>
@@ -1466,7 +1466,7 @@
       <price>1745</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux Koln GLK-0203L</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="64288854" available="false">
       <id>64288854</id>
@@ -1682,7 +1682,7 @@
       <price>641</price>
       <currencyId>UAH</currencyId>
       <name>Полиця одинарна Globus Lux SQ9499</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="60298055" available="true">
       <id>60298055</id>
@@ -2060,7 +2060,7 @@
       <price>294</price>
       <currencyId>UAH</currencyId>
       <name>Гачок одинарний Globus Lux SQ9411</name>
-      <stock_quantity>50</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="60308993" available="false">
       <id>60308993</id>
@@ -2159,7 +2159,7 @@
       <price>1945</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ  CORSICA TC 16601-H48 на гайці,шланги TAQ-M1055,D35</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="55498105" available="true">
       <id>55498105</id>
@@ -2375,7 +2375,7 @@
       <price>2900</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Niagara GLN-0208</name>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="52797559" available="false">
       <id>52797559</id>
