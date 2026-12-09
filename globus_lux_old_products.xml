@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 15:33">
+<yml_catalog date="2026-12-09 16:38">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -647,7 +647,7 @@
       <price>7390</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux VAN-DS0026 Milano Лійка.Тропік30*30см нерж з виливом латунь-Штанга H=135см</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="79013926" available="false">
       <id>79013926</id>
