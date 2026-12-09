@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 04:02">
+<yml_catalog date="2026-12-09 07:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -3265,7 +3265,7 @@
     <offer id="12230" available="true">
       <vendorCode>000012230</vendorCode>
       <categoryId>11</categoryId>
-      <price>2190</price>
+      <price>2360</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB 07202-H36, Шланги TAQ-M1055</name>
@@ -3293,7 +3293,7 @@
     <offer id="12232" available="false">
       <vendorCode>000012232</vendorCode>
       <categoryId>11</categoryId>
-      <price>2560</price>
+      <price>2825</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ BARTS TB 07218-H36</name>
@@ -3943,7 +3943,7 @@
     <offer id="13598" available="false">
       <vendorCode>000013598</vendorCode>
       <categoryId>11</categoryId>
-      <price>1880</price>
+      <price>2025</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ BARTS TB 07601-H36, Шланги TAQ-M1055</name>
@@ -4000,7 +4000,7 @@
     <offer id="13600" available="false">
       <vendorCode>000013600</vendorCode>
       <categoryId>11</categoryId>
-      <price>2000</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ BARTS TB 07423-H36, Шланги TAQ-M1055</name>
@@ -4027,7 +4027,7 @@
     <offer id="13602" available="true">
       <vendorCode>000013602</vendorCode>
       <categoryId>11</categoryId>
-      <price>3390</price>
+      <price>3755</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ BARTS TB 07101-H36</name>
@@ -4081,7 +4081,7 @@
     <offer id="13604" available="false">
       <vendorCode>000013604</vendorCode>
       <categoryId>11</categoryId>
-      <price>4090</price>
+      <price>4370</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ BARTS TB 8817-H18, Шланги TAQ-M0855</name>
@@ -4338,7 +4338,7 @@
     <offer id="14254" available="false">
       <vendorCode>000014254</vendorCode>
       <categoryId>11</categoryId>
-      <price>2720</price>
+      <price>3020</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душа TOPAZ BARTS TB 07705-H36</name>
@@ -4365,7 +4365,7 @@
     <offer id="14256" available="false">
       <vendorCode>000014256</vendorCode>
       <categoryId>62</categoryId>
-      <price>343</price>
+      <price>351</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-150 хром 150см посилений рухома гайка, Blister</name>
@@ -4382,7 +4382,7 @@
     <offer id="14258" available="false">
       <vendorCode>000014258</vendorCode>
       <categoryId>62</categoryId>
-      <price>382</price>
+      <price>392</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-175 хром 175см посилений рухома гайка, Blister</name>
@@ -4398,7 +4398,7 @@
     <offer id="14259" available="true">
       <vendorCode>000014259</vendorCode>
       <categoryId>62</categoryId>
-      <price>409</price>
+      <price>433</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-200 хром 200см посилений рухома гайка, Blister</name>
@@ -4414,7 +4414,7 @@
     <offer id="14260" available="true">
       <vendorCode>000014260</vendorCode>
       <categoryId>62</categoryId>
-      <price>311</price>
+      <price>318</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-120 хром 120см посилений рухома гайка, Blister</name>
@@ -4430,7 +4430,7 @@
     <offer id="14261" available="true">
       <vendorCode>000014261</vendorCode>
       <categoryId>62</categoryId>
-      <price>241</price>
+      <price>247</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Шланг для душу TOPAZ TSH-6004-65 хром 65см посилений, Blister</name>
@@ -4446,7 +4446,7 @@
     <offer id="14743" available="true">
       <vendorCode>000014743</vendorCode>
       <categoryId>11</categoryId>
-      <price>2175</price>
+      <price>2405</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ SARDINIA TS 08201-H18</name>
@@ -4473,7 +4473,7 @@
     <offer id="14744" available="false">
       <vendorCode>000014744</vendorCode>
       <categoryId>11</categoryId>
-      <price>2640</price>
+      <price>2925</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ SARDINIA TS 08221-H20</name>
@@ -4589,7 +4589,7 @@
     <offer id="14751" available="false">
       <vendorCode>000014751</vendorCode>
       <categoryId>95</categoryId>
-      <price>1545</price>
+      <price>1650</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Кран-дозатор для умивальника TOPAZ TP-0301</name>
@@ -4877,7 +4877,7 @@
     <offer id="14767" available="true">
       <vendorCode>000014767</vendorCode>
       <categoryId>95</categoryId>
-      <price>960</price>
+      <price>1085</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Кран-дозатор для пісуара TOPAZ TP-0201A</name>
@@ -4919,7 +4919,7 @@
     <offer id="14769" available="false">
       <vendorCode>000014769</vendorCode>
       <categoryId>11</categoryId>
-      <price>4350</price>
+      <price>5185</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ SARDINIA TS 08116-H19</name>
@@ -4947,7 +4947,7 @@
     <offer id="14770" available="false">
       <vendorCode>000014770</vendorCode>
       <categoryId>11</categoryId>
-      <price>7435</price>
+      <price>8555</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач  для кухні під осмос TOPAZ SARDINIA TS 8812-H24-PVD-S гнучкий вилив-душ, нікель.D35,TAQ-M10</name>
@@ -6432,7 +6432,7 @@
     <offer id="15532" available="false">
       <vendorCode>000015532</vendorCode>
       <categoryId>11</categoryId>
-      <price>1880</price>
+      <price>2130</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB 07201-H36 висота H-130мм ,шланги TAQ-M1055,D35</name>
@@ -6460,7 +6460,7 @@
     <offer id="15770" available="false">
       <vendorCode>000015770</vendorCode>
       <categoryId>11</categoryId>
-      <price>2000</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ BARTS TB 07403-H36, Шланги TAQ-M1055</name>
@@ -6518,7 +6518,7 @@
     <offer id="15810" available="false">
       <vendorCode>000015810</vendorCode>
       <categoryId>11</categoryId>
-      <price>4350</price>
+      <price>5035</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ BARTS TB 07116-H36</name>
@@ -6646,7 +6646,7 @@
     <offer id="15839" available="false">
       <vendorCode>000015839</vendorCode>
       <categoryId>59</categoryId>
-      <price>704</price>
+      <price>745</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH-77</name>
@@ -7151,7 +7151,7 @@
     <offer id="16607" available="false">
       <vendorCode>000016607</vendorCode>
       <categoryId>11</categoryId>
-      <price>4660</price>
+      <price>5225</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ SARDINIA TS 08131-H19N</name>
@@ -7207,7 +7207,7 @@
     <offer id="16704" available="false">
       <vendorCode>000016704</vendorCode>
       <categoryId>11</categoryId>
-      <price>2125</price>
+      <price>2360</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ CORSICA TC 16221-H48 на гайці, шланги TAQ-M1055,D35</name>
@@ -7265,7 +7265,7 @@
     <offer id="16706" available="false">
       <vendorCode>000016706</vendorCode>
       <categoryId>11</categoryId>
-      <price>3765</price>
+      <price>4030</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ CORSICA TC 16101-H48</name>
@@ -7294,7 +7294,7 @@
     <offer id="16707" available="false">
       <vendorCode>000016707</vendorCode>
       <categoryId>11</categoryId>
-      <price>2000</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8809-H48</name>
@@ -7322,7 +7322,7 @@
     <offer id="16709" available="false">
       <vendorCode>000016709</vendorCode>
       <categoryId>11</categoryId>
-      <price>2465</price>
+      <price>2635</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18221-H52, Шланги TAQ-M1055</name>
@@ -7353,7 +7353,7 @@
     <offer id="16711" available="false">
       <vendorCode>000016711</vendorCode>
       <categoryId>11</categoryId>
-      <price>2475</price>
+      <price>2750</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ ODISS TO 18601-H52 на гайці,Хром,шланги TAQ-M1055,D35</name>
@@ -7383,7 +7383,7 @@
     <offer id="16712" available="true">
       <vendorCode>000016712</vendorCode>
       <categoryId>11</categoryId>
-      <price>3515</price>
+      <price>3680</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душа TOPAZ ODISS TO 18701-H52</name>
@@ -7411,7 +7411,7 @@
     <offer id="16713" available="false">
       <vendorCode>000016713</vendorCode>
       <categoryId>11</categoryId>
-      <price>4855</price>
+      <price>5375</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ ODISS TO 18101-H52</name>
@@ -8702,7 +8702,7 @@
     <offer id="18025" available="false">
       <vendorCode>000018025</vendorCode>
       <categoryId>59</categoryId>
-      <price>1010</price>
+      <price>985</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ SARDINIA TP-240</name>
@@ -8749,7 +8749,7 @@
     <offer id="18040" available="false">
       <vendorCode>000018040</vendorCode>
       <categoryId>11</categoryId>
-      <price>4165</price>
+      <price>4440</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ LEXI TL 21401-H57, Шланги TAQ-M1055</name>
@@ -8867,7 +8867,7 @@
     <offer id="18084" available="false">
       <vendorCode>000018084</vendorCode>
       <categoryId>11</categoryId>
-      <price>3910</price>
+      <price>4890</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ LEXI TL 21401-H57-BB на гайці,Чорний мат.,шланги TAQ-M1055,D25</name>
@@ -9062,7 +9062,7 @@
     <offer id="18125" available="false">
       <vendorCode>000018125</vendorCode>
       <categoryId>59</categoryId>
-      <price>618</price>
+      <price>683</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH88-CR</name>
@@ -12803,7 +12803,7 @@
     <offer id="19541" available="false">
       <vendorCode>000019541</vendorCode>
       <categoryId>11</categoryId>
-      <price>2155</price>
+      <price>2365</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL-21201-H57-0, Шланги TAQ-M1055</name>
@@ -12832,7 +12832,7 @@
     <offer id="19543" available="true">
       <vendorCode>000019543</vendorCode>
       <categoryId>11</categoryId>
-      <price>4510</price>
+      <price>4970</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ LEXI TL21101A-H57-0</name>
@@ -12859,7 +12859,7 @@
     <offer id="19544" available="false">
       <vendorCode>000019544</vendorCode>
       <categoryId>11</categoryId>
-      <price>3695</price>
+      <price>4225</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ LEXI TL 21101-H57-0</name>
@@ -12886,7 +12886,7 @@
     <offer id="19545" available="false">
       <vendorCode>000019545</vendorCode>
       <categoryId>11</categoryId>
-      <price>2155</price>
+      <price>2650</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21201-H57-BL на гайці,Чорний мат.,шланги TAQ-M1055,D25</name>
@@ -12913,7 +12913,7 @@
     <offer id="19546" available="true">
       <vendorCode>000019546</vendorCode>
       <categoryId>11</categoryId>
-      <price>2580</price>
+      <price>2980</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21201-H57-CW</name>
@@ -12968,7 +12968,7 @@
     <offer id="19549" available="false">
       <vendorCode>000019549</vendorCode>
       <categoryId>11</categoryId>
-      <price>2365</price>
+      <price>2940</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21201-H57-GB на гайці, титан блиск PVD,шланги TAQ-M1055,D25</name>
@@ -12996,7 +12996,7 @@
     <offer id="19550" available="true">
       <vendorCode>000019550</vendorCode>
       <categoryId>11</categoryId>
-      <price>3895</price>
+      <price>4680</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ LEXI TL21208-H57-0</name>
@@ -13079,7 +13079,7 @@
     <offer id="19554" available="false">
       <vendorCode>000019554</vendorCode>
       <categoryId>11</categoryId>
-      <price>4510</price>
+      <price>4855</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ LEXI TL 21101-H57-W</name>
@@ -13108,7 +13108,7 @@
     <offer id="19555" available="true">
       <vendorCode>000019555</vendorCode>
       <categoryId>11</categoryId>
-      <price>2720</price>
+      <price>3315</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душа TOPAZ LEXI TL 21701-H57-0</name>
@@ -13303,7 +13303,7 @@
     <offer id="19563" available="false">
       <vendorCode>000019563</vendorCode>
       <categoryId>11</categoryId>
-      <price>3620</price>
+      <price>4005</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB 07206-H36</name>
@@ -13864,7 +13864,7 @@
     <offer id="20139" available="false">
       <vendorCode>000020139</vendorCode>
       <categoryId>11</categoryId>
-      <price>4125</price>
+      <price>4820</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21203-H57-BL високий,Чорний мат.,шланги TAQ-M1055,D25</name>
@@ -13967,7 +13967,7 @@
     <offer id="20157" available="false">
       <vendorCode>000020157</vendorCode>
       <categoryId>11</categoryId>
-      <price>2350</price>
+      <price>2650</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21201-H57-W на гайці, Білий глянець ,шланги TAQ-M1055,D25</name>
@@ -13996,7 +13996,7 @@
     <offer id="20160" available="false">
       <vendorCode>000020160</vendorCode>
       <categoryId>11</categoryId>
-      <price>4220</price>
+      <price>4680</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ ODISS TO 18208-H52</name>
@@ -15065,7 +15065,7 @@
     <offer id="20809" available="false">
       <vendorCode>000020809</vendorCode>
       <categoryId>59</categoryId>
-      <price>1035</price>
+      <price>995</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH77-BL</name>
@@ -15085,7 +15085,7 @@
     <offer id="20810" available="false">
       <vendorCode>000020810</vendorCode>
       <categoryId>59</categoryId>
-      <price>905</price>
+      <price>900</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH88-BL</name>
@@ -15105,7 +15105,7 @@
     <offer id="20811" available="false">
       <vendorCode>000020811</vendorCode>
       <categoryId>59</categoryId>
-      <price>2025</price>
+      <price>1960</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ TSQ-250-BL</name>
@@ -15126,7 +15126,7 @@
     <offer id="20812" available="false">
       <vendorCode>000020812</vendorCode>
       <categoryId>59</categoryId>
-      <price>1565</price>
+      <price>1530</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ TSQ-250-CR</name>
@@ -15147,7 +15147,7 @@
     <offer id="20832" available="false">
       <vendorCode>000020832</vendorCode>
       <categoryId>59</categoryId>
-      <price>1060</price>
+      <price>1055</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ P-1019-S</name>
@@ -15165,7 +15165,7 @@
     <offer id="20833" available="false">
       <vendorCode>000020833</vendorCode>
       <categoryId>59</categoryId>
-      <price>1150</price>
+      <price>1140</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ P-1019-B-S</name>
@@ -15183,7 +15183,7 @@
     <offer id="20839" available="false">
       <vendorCode>000020839</vendorCode>
       <categoryId>11</categoryId>
-      <price>2630</price>
+      <price>2905</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18221-H52-BL</name>
@@ -15238,7 +15238,7 @@
     <offer id="20841" available="false">
       <vendorCode>000020841</vendorCode>
       <categoryId>11</categoryId>
-      <price>5550</price>
+      <price>5920</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ ODISS TO 18101-H52-BL</name>
@@ -15292,7 +15292,7 @@
     <offer id="20844" available="false">
       <vendorCode>000020844</vendorCode>
       <categoryId>11</categoryId>
-      <price>4470</price>
+      <price>5455</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI ODISS TO 18203-H52-BL</name>
@@ -15320,7 +15320,7 @@
     <offer id="20845" available="false">
       <vendorCode>000020845</vendorCode>
       <categoryId>11</categoryId>
-      <price>4595</price>
+      <price>5395</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18235-H66-BL</name>
@@ -15350,7 +15350,7 @@
     <offer id="20846" available="false">
       <vendorCode>000020846</vendorCode>
       <categoryId>11</categoryId>
-      <price>4690</price>
+      <price>4680</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18235-H66</name>
@@ -15489,7 +15489,7 @@
     <offer id="20985" available="false">
       <vendorCode>000020985</vendorCode>
       <categoryId>11</categoryId>
-      <price>2705</price>
+      <price>3135</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8809-H48-GB- cartridge D35 шланги TAQ-M1055, титан блиск PVD</name>
@@ -15774,7 +15774,7 @@
     <offer id="20999" available="true">
       <vendorCode>000020999</vendorCode>
       <categoryId>11</categoryId>
-      <price>4360</price>
+      <price>5180</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21235-H57A-BL</name>
@@ -15803,7 +15803,7 @@
     <offer id="21000" available="false">
       <vendorCode>000021000</vendorCode>
       <categoryId>11</categoryId>
-      <price>4330</price>
+      <price>4605</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21235-H57A</name>
@@ -17749,7 +17749,7 @@
     <offer id="21359" available="true">
       <vendorCode>000021359</vendorCode>
       <categoryId>11</categoryId>
-      <price>2310</price>
+      <price>2750</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ LEXI TL- 21601-H57 на гайці,Хром,шланги TAQ-M1055,D35</name>
@@ -17803,7 +17803,7 @@
     <offer id="21361" available="false">
       <vendorCode>000021361</vendorCode>
       <categoryId>11</categoryId>
-      <price>4645</price>
+      <price>5035</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ  ODISS TO 18203-H52, Шланги TAQ-M1055</name>
@@ -18075,7 +18075,7 @@
     <offer id="21458" available="false">
       <vendorCode>000021458</vendorCode>
       <categoryId>11</categoryId>
-      <price>1870</price>
+      <price>2320</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ CLINIC TCL-15011</name>
@@ -18103,7 +18103,7 @@
     <offer id="21459" available="false">
       <vendorCode>000021459</vendorCode>
       <categoryId>11</categoryId>
-      <price>2620</price>
+      <price>3110</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CLINIC TCL-15044</name>
@@ -18130,7 +18130,7 @@
     <offer id="21460" available="false">
       <vendorCode>000021460</vendorCode>
       <categoryId>11</categoryId>
-      <price>1740</price>
+      <price>1975</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CLINIC TCL-15033</name>
@@ -18157,7 +18157,7 @@
     <offer id="21534" available="false">
       <vendorCode>000021534</vendorCode>
       <categoryId>11</categoryId>
-      <price>2430</price>
+      <price>3075</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ ODISS TO 18601-H52-BL</name>
@@ -18184,7 +18184,7 @@
     <offer id="21535" available="false">
       <vendorCode>000021535</vendorCode>
       <categoryId>11</categoryId>
-      <price>2285</price>
+      <price>3075</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ LEXI TL 21601-H57-BL на гайці,Чорний мат.,шланги TAQ-M1055,D35</name>
@@ -18347,7 +18347,7 @@
     <offer id="21542" available="true">
       <vendorCode>000021542</vendorCode>
       <categoryId>11</categoryId>
-      <price>2620</price>
+      <price>2930</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8853-04-GR, Шланги TAQ-M1055</name>
@@ -20980,7 +20980,7 @@
     <offer id="22536" available="false">
       <vendorCode>000022536</vendorCode>
       <categoryId>11</categoryId>
-      <price>2630</price>
+      <price>2905</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18221-H52-WW на гайці, Білий матовий ,шланги TAQ-M1055,D35</name>
@@ -21008,7 +21008,7 @@
     <offer id="22537" available="false">
       <vendorCode>000022537</vendorCode>
       <categoryId>11</categoryId>
-      <price>5550</price>
+      <price>5920</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ ODISS TO 18101-H52-WW</name>
@@ -26005,7 +26005,7 @@
     <offer id="27406" available="false">
       <vendorCode>000027406</vendorCode>
       <categoryId>11</categoryId>
-      <price>1750</price>
+      <price>1975</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ CAPRI TCA 15207-H44 картридж D25,H=140,  шлангиTAQ-M0855</name>
@@ -26038,7 +26038,7 @@
     <offer id="27407" available="false">
       <vendorCode>000027407</vendorCode>
       <categoryId>11</categoryId>
-      <price>3125</price>
+      <price>3680</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ CAPRI TCA-15206-H43 гігієнічний зі стоп-лійкою вбудований клапан D35</name>
@@ -26067,7 +26067,7 @@
     <offer id="27408" available="false">
       <vendorCode>000027408</vendorCode>
       <categoryId>11</categoryId>
-      <price>3210</price>
+      <price>3565</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ CAPRI TCA-15101-H43 картридж D35 (комплект)</name>
@@ -26096,7 +26096,7 @@
     <offer id="27409" available="true">
       <vendorCode>000027409</vendorCode>
       <categoryId>11</categoryId>
-      <price>2705</price>
+      <price>2980</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душа TOPAZ CAPRI TCA-15701-H43 вертикальний,картридж D35 (комплект)</name>
@@ -26274,7 +26274,7 @@
     <offer id="27415" available="false">
       <vendorCode>000027415</vendorCode>
       <categoryId>11</categoryId>
-      <price>1910</price>
+      <price>2150</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душу вбудований TOPAZ CAPRI TCA-15705-H43 на один вихід, без душового комплекту D35</name>
@@ -26328,7 +26328,7 @@
     <offer id="27419" available="false">
       <vendorCode>000027419</vendorCode>
       <categoryId>11</categoryId>
-      <price>2080</price>
+      <price>2240</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душу вбудований TOPAZ ODISS TO-18105-H66 на один вихід, без душового комплекту</name>
@@ -26355,7 +26355,7 @@
     <offer id="27420" available="false">
       <vendorCode>000027420</vendorCode>
       <categoryId>11</categoryId>
-      <price>2665</price>
+      <price>2905</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18401-H61B  , Шланги TAQ-M0855</name>
@@ -26852,7 +26852,7 @@
     <offer id="27745" available="false">
       <vendorCode>000027745</vendorCode>
       <categoryId>59</categoryId>
-      <price>410</price>
+      <price>392</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка TOPAZ SARDINIA TP-200</name>
@@ -27454,7 +27454,7 @@
     <offer id="28486" available="false">
       <vendorCode>000028486</vendorCode>
       <categoryId>11</categoryId>
-      <price>3390</price>
+      <price>4030</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ CORSICA TC 16208-H48</name>
@@ -27949,7 +27949,7 @@
     <offer id="28524" available="false">
       <vendorCode>000028524</vendorCode>
       <categoryId>11</categoryId>
-      <price>3390</price>
+      <price>4030</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ CAPRI TCA-15208-H43</name>
@@ -28311,7 +28311,7 @@
     <offer id="28674" available="false">
       <vendorCode>000028674</vendorCode>
       <categoryId>11</categoryId>
-      <price>4575</price>
+      <price>5395</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ ODISS TO 18235-H66-WW</name>
@@ -28486,7 +28486,7 @@
     <offer id="28879" available="false">
       <vendorCode>000028879</vendorCode>
       <categoryId>11</categoryId>
-      <price>1970</price>
+      <price>2170</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LOFT TLF 32201-H75-C</name>
@@ -28515,7 +28515,7 @@
     <offer id="28880" available="false">
       <vendorCode>000028880</vendorCode>
       <categoryId>11</categoryId>
-      <price>3125</price>
+      <price>3330</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LOFT TLF 32203-H75-C, Шланги TAQ-M0855</name>
@@ -28544,7 +28544,7 @@
     <offer id="28881" available="true">
       <vendorCode>000028881</vendorCode>
       <categoryId>11</categoryId>
-      <price>4510</price>
+      <price>4530</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ LOFT TLF 32235-H39-C</name>
@@ -29334,7 +29334,7 @@
     <offer id="29369" available="true">
       <vendorCode>000029369</vendorCode>
       <categoryId>11</categoryId>
-      <price>2995</price>
+      <price>3330</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ LOFT TLF 8854-H39-GP-B01, Шланги TAQ-M0855</name>
@@ -30071,7 +30071,7 @@
     <offer id="30871" available="false">
       <vendorCode>000030871</vendorCode>
       <categoryId>11</categoryId>
-      <price>4915</price>
+      <price>5110</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ LOFT TLF 32101-H75-C</name>
@@ -30104,7 +30104,7 @@
     <offer id="30872" available="false">
       <vendorCode>000030872</vendorCode>
       <categoryId>11</categoryId>
-      <price>2035</price>
+      <price>2170</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для біде TOPAZ LOFT TLF 32601-H75-C</name>
@@ -30255,7 +30255,7 @@
     <offer id="30878" available="false">
       <vendorCode>000030878</vendorCode>
       <categoryId>11</categoryId>
-      <price>5965</price>
+      <price>6350</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ SARDINIA TS 08401-H71-PVD-NB</name>
@@ -30286,7 +30286,7 @@
     <offer id="30879" available="true">
       <vendorCode>000030879</vendorCode>
       <categoryId>11</categoryId>
-      <price>6705</price>
+      <price>7000</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ SARDINIA TS 08401-H71-GP</name>
@@ -30712,7 +30712,7 @@
     <offer id="31401" available="true">
       <vendorCode>000031401</vendorCode>
       <categoryId>11</categoryId>
-      <price>3845</price>
+      <price>4375</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB-07235-H36 вбудований у стіну, cartridge D35</name>
@@ -30832,7 +30832,7 @@
     <offer id="31406" available="false">
       <vendorCode>000031406</vendorCode>
       <categoryId>11</categoryId>
-      <price>4395</price>
+      <price>4675</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни TOPAZ Moderno TMD-33101-H78A</name>
@@ -30861,7 +30861,7 @@
     <offer id="31408" available="false">
       <vendorCode>000031408</vendorCode>
       <categoryId>11</categoryId>
-      <price>3205</price>
+      <price>3330</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для душу TOPAZ MODERNO TMD-33701-H78A</name>
@@ -30891,7 +30891,7 @@
     <offer id="31409" available="false">
       <vendorCode>000031409</vendorCode>
       <categoryId>11</categoryId>
-      <price>2120</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ  MODERNO TMD-33403-H78A</name>
@@ -30920,7 +30920,7 @@
     <offer id="31410" available="false">
       <vendorCode>000031410</vendorCode>
       <categoryId>11</categoryId>
-      <price>5550</price>
+      <price>5875</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ  MODERNO TMD-33203S-H78A, Шланги TAQ-M0865</name>
@@ -31456,7 +31456,7 @@
     <offer id="31715" available="false">
       <vendorCode>000031715</vendorCode>
       <categoryId>11</categoryId>
-      <price>4090</price>
+      <price>4450</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ MODERNO TMD-8817-H23-BL</name>
@@ -31487,7 +31487,7 @@
     <offer id="31716" available="false">
       <vendorCode>000031716</vendorCode>
       <categoryId>11</categoryId>
-      <price>2620</price>
+      <price>2930</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ MODERNO TMD-8853-H78A-GR</name>
@@ -31516,7 +31516,7 @@
     <offer id="31717" available="false">
       <vendorCode>000031717</vendorCode>
       <categoryId>11</categoryId>
-      <price>3290</price>
+      <price>3655</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ MODERNO TMD-8853-H78A-PVD-GR</name>
@@ -31545,7 +31545,7 @@
     <offer id="31723" available="false">
       <vendorCode>000031723</vendorCode>
       <categoryId>11</categoryId>
-      <price>4090</price>
+      <price>4450</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ MODERNO TMD-8817-H23-GR</name>
@@ -31633,7 +31633,7 @@
     <offer id="31764" available="false">
       <vendorCode>000031764</vendorCode>
       <categoryId>11</categoryId>
-      <price>2620</price>
+      <price>2930</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8853-03-BG</name>
@@ -31663,7 +31663,7 @@
     <offer id="31765" available="false">
       <vendorCode>000031765</vendorCode>
       <categoryId>11</categoryId>
-      <price>4090</price>
+      <price>4450</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для кухні TOPAZ MODERNO TMD-8817-H23-BG</name>
@@ -32328,6 +32328,760 @@
       <param name="Матеріал">Латунь</param>
       <param name="Колір">Хром</param>
       <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32081" available="false">
+      <vendorCode>000032081</vendorCode>
+      <categoryId>11</categoryId>
+      <price>6970</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для ванни вбудований TOPAZ BARTS TBG 07222-H36</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для ванни вбудований TOPAZ BARTS TBG 07222-H36  виходів 2, лійка ручна , вилив 190мм,D35<br>Серія змішувачів TOPAZ дивує своєю вишуканістю форм, надійністю в експлуатації, витонченим дизайном.<br>Призначення: Душ<br>Вид монтажу душової системи: Настінний, на 2 виходи води<br>Вид змішувача: Одноважільний<br>Тип виливу: литий<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>Ручна лійка<br>Шланг для ручної лійки<br>Змішувач латунний<br>Кріплення до стіни<br>Вилив - 190 мм<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Гарантія: 12 місяців офіційної гарантії від виробника.<br><br>Вага нетто: 2,8 кг<br>Вага брутто: 3,35 кг<br>Розмір упаковки ВхШхГ: 30х47х9 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32081/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32081/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">BARTS</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Прихований</param>
+      <param name="Керування">Двоважельний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">3.200000</param>
+      <param name="Об&apos;єм (м³)">0.014000</param>
+    </offer>
+    <offer id="32095" available="true">
+      <vendorCode>000032095</vendorCode>
+      <categoryId>44</categoryId>
+      <price>4980</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux GLA-0005NE LAGUNA, без вилива латунь, EURO</name>
+      <stock_quantity>10</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLA-0005NE LAGUNA, без вилива латунь, EURO<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпуси виготовлені з латуні з вмістом міді не менше 70%<br><br><br>Компанія займається виробництвом: якісних змішувачів, душових систем і шлангів для душа а також різноманітних товарів для кухні і ванної кімнати.<br>Продукція ТМ «Globus Lux» вважається однією з найбезпечніших, надійних і простих в обслуговуванні і поставляється в багато країн світу.<br>Сучасне високоточне обладнання, ретельний контроль якості, використання європейських комплектуючих, якісних матеріалів (латунь, нержавіюча сталь SUS 304), а також помірна ціна - все це разом дозволило компанії завоювати себе одне з провідних місць на світовому ринку.<br>У Деяких моделях змішувачів ТМ «Globus Lux» використовуються ексклюзивні картриджі торгівельної марки ″Sedal″ (Іспанія), які витримують гідравлічний тиск до 4 МРА, а працездатність зберігається при 1 млн. Циклов включення і виключення навіть при змінних тиску води.<br>Змішувачі виробництва ТМ «Globus Lux» вигідно відрізняються від своїх конкурентів низку незаперечних переваг: використання якісної латуні або нержавіючої сталі, якісне хромоване напилення, посилені гайки і ручки.<br>Кожен може знайти в ТМ «Globus Lux» для себе той дизайн і комплектацію, яка потрібна саме йому і саме сьогодні.<br>Купуючи товари ТМ «Globus Lux» ви можете довгий час НЕ замислюватися над сантехнікою в будинку, так як навіть через роки змішувачі та душові стійки «Globus Lux» будуть виглядати сучасно і якісно.<br><br>Вага брутто: 4,39 кг<br>Вага нетто: 3,39 кг<br>Розмір упаковки ВхШхГ: 16х50х27 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32095/8.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">LAGUNA</param>
+      <param name="Призначення">Для душу</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32097" available="true">
+      <vendorCode>000032097</vendorCode>
+      <categoryId>44</categoryId>
+      <price>6025</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux LAGUNA GLA-0002NE</name>
+      <stock_quantity>10</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLA-0002NE LAGUNA, з поворотнім виливом латунь. EURO<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпуси виготовлені з латуні з вмістом міді не менше 70%<br><br>Компанія займається виробництвом: якісних змішувачів, душових систем і шлангів для душа а також різноманітних товарів для кухні і ванної кімнати.<br>Продукція ТМ «Globus Lux» вважається однією з найбезпечніших, надійних і простих в обслуговуванні і поставляється в багато країн світу.<br>Сучасне високоточне обладнання, ретельний контроль якості, використання європейських комплектуючих, якісних матеріалів (латунь, нержавіюча сталь SUS 304), а також помірна ціна - все це разом дозволило компанії завоювати себе одне з провідних місць на світовому ринку.<br>У Деяких моделях змішувачів ТМ «Globus Lux» використовуються ексклюзивні картриджі торгівельної марки ″Sedal″ (Іспанія), які витримують гідравлічний тиск до 4 МРА, а працездатність зберігається при 1 млн. Циклов включення і виключення навіть при змінних тиску води.<br>Змішувачі виробництва ТМ «Globus Lux» вигідно відрізняються від своїх конкурентів низку незаперечних переваг: використання якісної латуні або нержавіючої сталі, якісне хромоване напилення, посилені гайки і ручки.<br>Кожен може знайти в ТМ «Globus Lux» для себе той дизайн і комплектацію, яка потрібна саме йому і саме сьогодні.<br>Купуючи товари ТМ «Globus Lux» ви можете довгий час НЕ замислюватися над сантехнікою в будинку, так як навіть через роки змішувачі та душові стійки «Globus Lux» будуть виглядати сучасно і якісно.<br><br><br>Вага брутто: 5,33 кг<br>Вага нетто: 4,13 кг<br>Розмір упаковки ВхШхГ: 13х70х31 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32097/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32097/2.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">LAGUNA</param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32138" available="true">
+      <vendorCode>000032138</vendorCode>
+      <categoryId>59</categoryId>
+      <price>245</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова лійка Globus Lux SUS-008H (7324900090)</name>
+      <stock_quantity>5</stock_quantity>
+      <description><![CDATA[Душова лійка Globus Lux SUS-008H нержавійка з масажним ефектом (7324900090)<br>Матеріал: нержавіюча сталь SUS304<br>Колір: нержавіюча сталь]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32138/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32138/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32138/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32138/4.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Тип">Ручна лійка</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Вага брутто (кг.)">0.200000</param>
+      <param name="Об&apos;єм (м³)">0.000662</param>
+    </offer>
+    <offer id="32166" available="true">
+      <vendorCode>000032166</vendorCode>
+      <categoryId>44</categoryId>
+      <price>8020</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux Termostatic GLQ-0040TE</name>
+      <stock_quantity>5</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLQ-0040TE Куб Termostatic Штанга Куб 1400мм  без вилива (Vernet cartr)<br>Призначення: Душова система<br>Вид монтажу змішувача: Настінний, на 2 виходи<br>Вид змішувача: Термостатик<br>Тип виливу: без<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>- змішувач, декоративні чаші, ексцентрики для змішувачів настінного монтажу<br>- верхній душ - квадратна лійка 23 см, стійка (80-120 см)<br>- ручна лійка, тримач для душа, шланг душовий<br>Габарити упаковки (ВхШхГ): 70х30х13 см<br>Вага в упаковці: 5 кг<br>Вага: 3.9 кг<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/8.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32166/9.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">Termostatic</param>
+      <param name="Призначення">Для душу</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Є</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32167" available="true">
+      <vendorCode>000032167</vendorCode>
+      <categoryId>44</categoryId>
+      <price>9300</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux Termostatic GLQ-0041TE</name>
+      <stock_quantity>5</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLQ-0041TE Termostatic Штанга Куб 1400мм з виливом (Vernet cartr)<br>Призначення: Душова система<br>Вид монтажу змішувача: Настінний, на 2 виходи<br>Вид змішувача: Термостатик<br>Тип виливу: поворотний (довжина виливу 18 см)<br>Штанга висота 1400мм<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>- змішувач, декоративні чаші, ексцентрики для змішувачів настінного монтажу<br>- верхній душ - квадратна лійка 23 см, стійка (85-140 см)<br>- ручна лійка, тримач для душа, шланг душовий<br>Габарити упаковки (ВхШхГ): 70х30х13 см<br>Вага в упаковці: 5 кг<br>Вага: 3.9 кг<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/10.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/11.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/8.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32167/9.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">Termostatic</param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Є</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32168" available="true">
+      <vendorCode>000032168</vendorCode>
+      <categoryId>44</categoryId>
+      <price>7395</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux Termostatic GLM-0040TE</name>
+      <stock_quantity>5</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLM-0040TE  Termostatic Штанга кругла 1200мм  без вилива (Vernet cartr)<br>Призначення: Душова система<br>Вид монтажу змішувача: Настінний, на 2 виходи<br>Вид змішувача: Термостатик<br>Тип виливу: без<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>- змішувач, декоративні чаші, ексцентрики для змішувачів настінного монтажу<br>- верхній душ - квадратна лійка 23 см, стійка (80-120 см)<br>- ручна лійка, тримач для душа, шланг душовий<br>Габарити упаковки (ВхШхГ): 70х30х13 см<br>Вага в упаковці: 5 кг<br>Вага: 3.9 кг<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/8.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32168/9.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">Termostatic</param>
+      <param name="Призначення">Для душу</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Є</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32169" available="true">
+      <vendorCode>000032169</vendorCode>
+      <categoryId>44</categoryId>
+      <price>8785</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux Termostatic GLM-0041TE</name>
+      <stock_quantity>5</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux GLM-0041TE  Termostatic Штанга кругла 1400мм з виливом (Vernet cartr)<br>Призначення: Душова система<br>Вид монтажу змішувача: Настінний, на 2 виходи<br>Вид змішувача: Термостатик<br>Тип виливу: поворотній<br>Матеріал: латунь<br>Колір виробу: хром<br>Штанга висота 1400мм<br>Комплектація:<br>- змішувач, декоративні чаші, ексцентрики для змішувачів настінного монтажу<br>- верхній душ - квадратна лійка 23 см, стійка (80-120 см)<br>- ручна лійка, тримач для душа, шланг душовий<br>Габарити упаковки (ВхШхГ): 70х30х13 см<br>Вага в упаковці: 5 кг<br>Вага: 3.9 кг<br>Країна-виробник товару: Китай<br>Гарантія: 12 місяців офіційної гарантії від виробника.]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/10.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/11.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/8.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32169/9.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">Termostatic</param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Є</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32170" available="false">
+      <vendorCode>000032170</vendorCode>
+      <categoryId>44</categoryId>
+      <price>4025</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux Kubus SKU-SH-250</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux KUBUS SKU-SH-250 -НЕРЖ. з виливом,штанга 1400мм, Лійка 250*250mm<br>Переваги душових систем Globus Lux:<br>Матеріал: харчова нержавіюча сталь SUS 304<br>наявність верхнього душа короткого типу,<br>«Ефект водоспаду»,<br>телескопічна душова штанга (регульована по висоті) <br>всі душі оснащені системою проти вапняних відкладень,<br>душовий шланг з посиленою обмоткою<br>Комплектація душової системи:<br>змішувач з нержавіючоії сталі<br>верхній душ 250 * 250 мм<br>тримач для душа,<br>душова штанга до 1400мм<br>кронштейн,<br>перемикаючий вентиль,<br>ручна лійка,<br>шланг душовий]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32170/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32170/2.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">KUBUS</param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Нержавіюча сталь</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32221" available="false">
+      <vendorCode>000032221</vendorCode>
+      <categoryId>44</categoryId>
+      <price>8015</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Душова система Globus Lux PIANO GLPN-0099</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Душова система Globus Lux PIANO GLPN-0099 поворотній вилив , клавішнийі,штанга круг1400мм,латунь<br>Комплектація:<br>Штанга (висота 115-145см)<br>Змішувач з поворотним виливом та клавішами-перемикачами<br>Верхня лійка тропік 250х250 мм<br>Ручна лійка NF-2201-00 Пластикова, 3-позиційна<br>Шланг<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпуси виготовлені з латуні з вмістом міді не менше 70%<br><br>Компанія займається виробництвом: якісних змішувачів, душових систем і шлангів для душа а також різноманітних товарів для кухні і ванної кімнати.<br>Продукція ТМ «Globus Lux» вважається однією з найбезпечніших, надійних і простих в обслуговуванні і поставляється в багато країн світу.<br>Сучасне високоточне обладнання, ретельний контроль якості, використання європейських комплектуючих, якісних матеріалів (латунь, нержавіюча сталь SUS 304), а також помірна ціна - все це разом дозволило компанії завоювати себе одне з провідних місць на світовому ринку.<br>У Деяких моделях змішувачів ТМ «Globus Lux» використовуються ексклюзивні картриджі торгівельної марки ″Sedal″ (Іспанія), які витримують гідравлічний тиск до 4 МРА, а працездатність зберігається при 1 млн. Циклов включення і виключення навіть при змінних тиску води.<br>Змішувачі виробництва ТМ «Globus Lux» вигідно відрізняються від своїх конкурентів низку незаперечних переваг: використання якісної латуні або нержавіючої сталі, якісне хромоване напилення, посилені гайки і ручки.<br>Кожен може знайти в ТМ «Globus Lux» для себе той дизайн і комплектацію, яка потрібна саме йому і саме сьогодні.<br>Купуючи товари ТМ «Globus Lux» ви можете довгий час НЕ замислюватися над сантехнікою в будинку, так як навіть через роки змішувачі та душові стійки «Globus Lux» будуть виглядати сучасно і якісно.]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32221/8.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">PIANO</param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">5.000000</param>
+      <param name="Об&apos;єм (м³)">0.044598</param>
+    </offer>
+    <offer id="32244" available="false">
+      <vendorCode>000032244</vendorCode>
+      <categoryId>11</categoryId>
+      <price>9870</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для ванни вбудований TOPAZ ODISS TO 18202-200N-BL</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для ванни вбудований TOPAZ ODISS TO 18202-200N-BL- 2 виходи, лійка ручна, вилив190мм.Чорний<br>Серія змішувачів TOPAZ дивує своєю вишуканістю форм, надійністю в експлуатації, витонченим дизайном.<br>Призначення: Душ<br>Вид монтажу душової системи: Настінний, на 2 виходи води<br>Вид змішувача: Одноважільний<br>Тип виливу: литий поворотній<br>Довжина 190 мм<br>Матеріал: латунь<br>Колір виробу: чорний<br>Комплектація:<br>Ручна лійка<br>Шланг для ручної лійки<br>Змішувач латунний<br>Кріплення до стіни<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Гарантія: 12 місяців офіційної гарантії від виробника.<br><br>Вага нетто: 2,8 кг<br>Вага брутто: 3,35 кг<br>Розмір упаковки ВхШхГ: 30х47х9 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32244/1.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">ODISS</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Прихований</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Чорний</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">3.000000</param>
+      <param name="Об&apos;єм (м³)">0.014000</param>
+    </offer>
+    <offer id="32245" available="false">
+      <vendorCode>000032245</vendorCode>
+      <categoryId>11</categoryId>
+      <price>4810</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для кухні TOPAZ MODERNO TMD 8818-H23-BL</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для кухні TOPAZ MODERNO TMD 8818-H23-BL чорний,Гофровилив,лійка-душ,Шланги 2шM8* 1/2-0,8м<br><br>Комплектація:<br>змішувач латунний<br>гнучкий шланг,<br>Шланг 2 шт  M8* 1/2-0,8м<br>Кріплення для змішувача - гайка<br>Колір: чорний матовий<br>КартриджTC-25-Картридж керамічний короткий D25-TOPAZ<br><br>Для виготовлення продукції ТМ TOPAZ використовуються матеріали відповідні суворим міжнародним гігієнічним стандартам та екологічним нормам.<br>Всі етапи створення продукції ретельно контролюються, що дозволяє компанії гарантувати бездоганну якість кожного виробу, яку оцінили тисячі споживачів в світі в цілому, і в Україні зокрема.<br>Також ТМ TOPAZ схвалена вітчизняними професіоналами.<br>З кожним роком компанія удосконалює свої технології, розробляючи все нові моделі, виходячи на новий рівень якості виробництва.<br>Доступні ціни ТМ TOPAZ дозволяють придбати зручну, красиву і якісну продукцію.<br>Гарантія на всі змішувачі марки TOPAZ становить 5 років<br>Виробництво сертифіковане по системі якості ISO 9001: 2000]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/7.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32245/8.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">MODERNO</param>
+      <param name="Призначення">Змішувачі для кухні</param>
+      <param name="Вид монтажу">Врізний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Чорний</param>
+      <param name="Тип виливу">Гнучкий</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">2.100000</param>
+      <param name="Об&apos;єм (м³)">0.009300</param>
+    </offer>
+    <offer id="32246" available="false">
+      <vendorCode>000032246</vendorCode>
+      <categoryId>11</categoryId>
+      <price>4810</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для кухні TOPAZ MODERNO TMD TMD 8818-H23-W</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для кухні TOPAZ MODERNO TMD 8818-H23-W Білий мат,Гофровилив,лійка-душ,Шланги 2шM8* 1/2-0,8м<br><br>Комплектація:<br>змішувач латунний<br>гнучкий шланг,<br>Шланг 2 шт  M8* 1/2-0,8м<br>Кріплення для змішувача - гайка<br>Колір: чорний матовий<br>КартриджTC-25-Картридж керамічний короткий D25-TOPAZ<br><br>Для виготовлення продукції ТМ TOPAZ використовуються матеріали відповідні суворим міжнародним гігієнічним стандартам та екологічним нормам.<br>Всі етапи створення продукції ретельно контролюються, що дозволяє компанії гарантувати бездоганну якість кожного виробу, яку оцінили тисячі споживачів в світі в цілому, і в Україні зокрема.<br>Також ТМ TOPAZ схвалена вітчизняними професіоналами.<br>З кожним роком компанія удосконалює свої технології, розробляючи все нові моделі, виходячи на новий рівень якості виробництва.<br>Доступні ціни ТМ TOPAZ дозволяють придбати зручну, красиву і якісну продукцію.<br>Гарантія на всі змішувачі марки TOPAZ становить 5 років<br>Виробництво сертифіковане по системі якості ISO 9001: 2000]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32246/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32246/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32246/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32246/4.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">MODERNO</param>
+      <param name="Призначення">Змішувачі для кухні</param>
+      <param name="Вид монтажу">Врізний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Білий</param>
+      <param name="Тип виливу">Гнучкий</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">2.100000</param>
+      <param name="Об&apos;єм (м³)">0.009300</param>
+    </offer>
+    <offer id="32248" available="false">
+      <vendorCode>000032248</vendorCode>
+      <categoryId>11</categoryId>
+      <price>4100</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для душа TOPAZ ODISS TO 08718-H52-BB</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для душа TOPAZ ODISS TO 08718-H52-BB боковий , D35 (комплект). чорний матовий (тип 105)<br><br>Серія змішувачів TOPAZ дивує своєю вишуканістю форм, надійністю в експлуатації, витонченим дизайном.<br>У комплектацію входить:<br>Змішувач з латуні<br>Душовий шланг<br>Душова лійка<br>Ексцентрики<br>Декоративні чаші<br>Кріплення для лійки<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Колір: чорний матовий<br><br>Якісна продукція TOPAZ прослужить Вам довгі роки<br><br>Вага нетто: 1,74 кг<br>Вага брутто: 2,04 кг<br>Розмір упаковки ВхШхГ: 20х22х17 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32248/7.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">ODISS</param>
+      <param name="Призначення">Змішувачі для душу</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Чорний</param>
+      <param name="Тип виливу">Гнучкий</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">2.250000</param>
+      <param name="Об&apos;єм (м³)">0.008250</param>
+    </offer>
+    <offer id="32249" available="false">
+      <vendorCode>000032249</vendorCode>
+      <categoryId>11</categoryId>
+      <price>2285</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для душа TOPAZ  SARDINIA TS 08701-H20-BB</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для душа TOPAZ  SARDINIA TS 08701-H20-BB<br>Комплектація:<br>Змішувач латунний<br>Лійка для душу<br>Шланг для душа<br>Кріплення для лійки<br>Ексцентрики<br>Декоративні чашки<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Колір: чорний матовий<br>Для виготовлення продукції ТМ TOPAZ використовуються матеріали відповідні суворим міжнародним гігієнічним стандартам та екологічним нормам.<br>Всі етапи створення продукції ретельно контролюються, що дозволяє компанії гарантувати бездоганну якість кожного виробу, яку оцінили тисячі споживачів в світі в цілому, і в Україні зокрема.<br><br>Також ТМ TOPAZ схвалена вітчизняними професіоналами.<br>З кожним роком компанія удосконалює свої технології, розробляючи все нові моделі, виходячи на новий рівень якості виробництва.<br>Доступні ціни ТМ TOPAZ дозволяють придбати зручну, красиву і якісну продукцію.<br>Гарантія на всі  змішувачі марки TOPAZ становить 5 років<br>Виробництво сертифіковане по системі якості ISO 9001: 2000<br><br>Габарити упаковки ВхГхШ: 16.5 х 22 х 19.5 см<br>Вага нетто: 1360 Отримати г<br>Вага брутто: 1780<br>Габарити (ШхВхГ): 210 х 145 х 124 мм]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32249/7.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">SARDINIA</param>
+      <param name="Призначення">Змішувачі для душу</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Чорний</param>
+      <param name="Тип виливу">Гнучкий</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">5.500000</param>
+      <param name="Об&apos;єм (м³)">0.063300</param>
+    </offer>
+    <offer id="32424" available="true">
+      <vendorCode>000032424</vendorCode>
+      <categoryId>30</categoryId>
+      <price>970</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка пряма TOPAZ 3101-S</name>
+      <stock_quantity>4</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3101-S-пряма Одинарна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br>Габарити упаковки ВхГхШ: 8.5 х 15 х 32 см<br>Вага нетто: 550 г<br>Вага брутто: 645 г<br>Габарити (ШхВхГ): 300 х 130 х 75 мм<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32424/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32424/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32425" available="false">
+      <vendorCode>000032425</vendorCode>
+      <categoryId>30</categoryId>
+      <price>2130</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка пряма TOPAZ 3102-S</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3102-S-пряма Подвійна SUS304-Хром<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32425/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32425/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32426" available="false">
+      <vendorCode>000032426</vendorCode>
+      <categoryId>30</categoryId>
+      <price>3680</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка в душову TOPAZ 3103-S-пряма Потрійна SUS304-Хром (300*130*75мм)</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3103-S-пряма Подвійна SUS304-Хром<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32426/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32426/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32427" available="true">
+      <vendorCode>000032427</vendorCode>
+      <categoryId>30</categoryId>
+      <price>930</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка кутова TOPAZ 3115-1S</name>
+      <stock_quantity>10</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3115-1S-кутова Одинарна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32427/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32427/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32428" available="true">
+      <vendorCode>000032428</vendorCode>
+      <categoryId>30</categoryId>
+      <price>1900</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка кутова TOPAZ 3115-2S</name>
+      <stock_quantity>4</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3115-2S-кутова Подвійна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32428/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32428/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32429" available="false">
+      <vendorCode>000032429</vendorCode>
+      <categoryId>30</categoryId>
+      <price>3330</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка кутова TOPAZ 3115-3S</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3115-3S-кутова Потрійна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32429/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32429/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32430" available="true">
+      <vendorCode>000032430</vendorCode>
+      <categoryId>30</categoryId>
+      <price>1900</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка кутова TOPAZ 3124-2S</name>
+      <stock_quantity>4</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3124-2S-кутова Подвійна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32430/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32430/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32430/3.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32431" available="false">
+      <vendorCode>000032431</vendorCode>
+      <categoryId>30</categoryId>
+      <price>2965</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Поличка в душову TOPAZ 3134-3S-кутова Потрійна SUS304-Хром</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Поличка в душову TOPAZ 3134-3S-кутова Потрійна SUS304-Хром <br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Матеріал виробу - SUS304<br>Колір виробу - Хром<br>Комплектація:<br>- Монтажні елементи<br>- Полиця<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32431/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32431/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32431/3.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Призначення">Для ванни</param>
+      <param name="Тип">Полиця</param>
+      <param name="Матеріал">Нержавіюча сталь</param>
+      <param name="Колір">Хром</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32493" available="false">
+      <vendorCode>000032493</vendorCode>
+      <categoryId>11</categoryId>
+      <price>9250</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для ванни вбудований TOPAZ ODISS TO-18222-H66</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для ванни вбудований TOPAZ ODISS TO-18222-H66- виходи 2, лійка ручна, каскад вилив 180мм<br>Серія змішувачів TOPAZ дивує своєю вишуканістю форм, надійністю в експлуатації, витонченим дизайном.<br>Призначення: Душ<br>Вид монтажу душової системи: Настінний, на 2 виходи води<br>Вид змішувача: Одноважільний<br>Тип виливу: литий<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>Ручна лійка<br>Шланг для ручної лійки<br>Змішувач латунний<br>Кріплення до стіни<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Гарантія: 12 місяців офіційної гарантії від виробника.<br><br>Вага нетто: 2,8 кг<br>Вага брутто: 3,35 кг<br>Розмір упаковки ВхШхГ: 30х47х9 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32493/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32493/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32493/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32493/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32493/5.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">ODISS</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Прихований</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32494" available="false">
+      <vendorCode>000032494</vendorCode>
+      <categoryId>11</categoryId>
+      <price>22695</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для ванни TOPAZ LEXI TL 21113-H57-BL</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для ванни TOPAZ LEXI TL 21113-H57-BL підлоговий монтаж, cartridge D35 Чорний Матовий<br>Колір: чорний матовий<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>-Картридж перемикач -FX-22(MD)C<br><br>Змішувач для ванни на ніжках відрізняється функціональністю, комфортом і красиво виглядає.<br>Підлоговий змішувач для ванни відмінно підходить для стилю ретро або хай-тек. Він прекрасно доповнить ванну. Також подібні змішувачі відмінно виглядають, якщо ванна оформляється в англійському стилі. Найкраще, якщо колір елементів деталей на ванні буде збігатися з кольором, який має змішувач для ванни на ніжках.<br><br>Вага брутто: 7,53 кг<br>Вага нетто: 6,20 кг<br><br>Габарити упаковки (В / Г / Ш) 190/370/930 мм]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32494/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32494/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32494/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32494/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32494/5.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">LEXI</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Підлоговий</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Чорний</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32539" available="false">
+      <vendorCode>000032539</vendorCode>
+      <categoryId>11</categoryId>
+      <price>6970</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Змішувач для ванни вбудований TOPAZ MODERNO TMD 33222-H78A</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Змішувач для ванни вбудований TOPAZ MODERNO TMD 33222-H78A  виходів 2, лійка ручна , вилив 190мм,D35<br>Серія змішувачів TOPAZ дивує своєю вишуканістю форм, надійністю в експлуатації, витонченим дизайном.<br>Призначення: Душ<br>Вид монтажу душової системи: Настінний, на 2 виходи води<br>Вид змішувача: Одноважільний<br>Тип виливу: литий<br>Матеріал: латунь<br>Колір виробу: хром<br>Комплектація:<br>Ручна лійка<br>Шланг для ручної лійки<br>Змішувач латунний<br>Кріплення до стіни<br>Вилив - 190 мм<br>TC-35-Картридж керамічний короткий D35-TOPAZ<br>Гарантія: 12 місяців офіційної гарантії від виробника.<br><br>Вага нетто: 2,8 кг<br>Вага брутто: 3,35 кг<br>Розмір упаковки ВхШхГ: 30х47х9 см]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32539/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32539/2.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Серія">MODERNO</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Прихований</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32540" available="false">
+      <vendorCode>000032540</vendorCode>
+      <categoryId>59</categoryId>
+      <price>688</price>
+      <currencyId>UAH</currencyId>
+      <vendor>TOPAZ</vendor>
+      <name>Душова лійка TOPAZ MODERNO TPMD-295</name>
+      <stock_quantity>0</stock_quantity>
+      <description><![CDATA[Душова лійка TPMD-295 Тропик MODERNO, хром 295*190мм , TOPAZ]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32540/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32540/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32540/3.jpeg</picture>
+      <param name="Країна походження"></param>
+      <param name="Країна реєстрації бренду"></param>
+      <param name="Тип">Тропічний душ</param>
+      <param name="Матеріал">ABS пластик</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32543" available="true">
+      <vendorCode>000032543</vendorCode>
+      <categoryId>11</categoryId>
+      <price>2165</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Змішувач для умивальника Globus Lux SANREMO GLSN-0401</name>
+      <stock_quantity>6</stock_quantity>
+      <description><![CDATA[Змішувач для умивальника Globus Lux  SANREMO GLSN-0401 латунь на гайці<br><br>Переваги змішувачів Globus Lux:<br>1. Довговічність і безвідмовність в експлуатації<br>2. Елегантність форм, міцність і надійність<br>3. Висока функціональність<br>4. Використання якісних екологічно чистих матеріалів<br>5. Інноваційні технології виробництва<br>6. Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>-змішувач латунний<br>-Шланги М10*1/2″-2шт<br>-Кріплення для змішувача - гайка]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32543/7.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">SANREMO</param>
+      <param name="Призначення">Змішувачі для раковин</param>
+      <param name="Вид монтажу">Врізний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32544" available="true">
+      <vendorCode>000032544</vendorCode>
+      <categoryId>11</categoryId>
+      <price>2825</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Змішувач для ванни Globus Lux SANREMO GLSN-0102N</name>
+      <stock_quantity>7</stock_quantity>
+      <description><![CDATA[Змішувач для ванної Globus Lux SANREMO GLSN-0102N ,латунь.EURO<br><br>Переваги змішувачів Globus Lux:<br>1. Довговічність і безвідмовність в експлуатації<br>2. Елегантність форм, міцність і надійність<br>3. Висока функціональність<br>4. Використання якісних екологічно чистих матеріалів<br>5. Інноваційні технології виробництва<br>6. Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>-змішувач латуний<br>-Тримач для душа,<br>-Ручна лійка,<br>-шланг душовий<br>-Ексцентрики для змішувачів настінного монтажу<br>-Декоративні чаші]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/6.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32544/7.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">SANREMO</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Стаціонарний</param>
+      <param name="Термостат">Немає</param>
+      <param name="Вага брутто (кг.)">0.000000</param>
+      <param name="Об&apos;єм (м³)">0.000000</param>
+    </offer>
+    <offer id="32545" available="true">
+      <vendorCode>000032545</vendorCode>
+      <categoryId>11</categoryId>
+      <price>2980</price>
+      <currencyId>UAH</currencyId>
+      <vendor>Globus Lux</vendor>
+      <name>Змішувач для ванни Globus Lux SANREMO GLSN-0208</name>
+      <stock_quantity>7</stock_quantity>
+      <description><![CDATA[Змішувач для ванної Globus Lux SANREMO GLSN-0208 вилив L350мм,EURO,латунь<br><br>Переваги змішувачів Globus Lux:<br>1. Довговічність і безвідмовність в експлуатації<br>2. Елегантність форм, міцність і надійність<br>3. Висока функціональність<br>4. Використання якісних екологічно чистих матеріалів<br>5. Інноваційні технології виробництва<br>6. Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>-змішувач латуний<br>-Вилив 350 мм<br>-Тримач для душа,<br>-Ручна лійка,<br>-шланг душовий<br>-Ексцентрики для змішувачів настінного монтажу<br>-Декоративні чаші]]></description>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/1.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/2.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/3.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/4.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/5.jpeg</picture>
+      <picture>https://b2b-sklad.com/storage/img/products/32545/6.jpeg</picture>
+      <param name="Країна походження">Китай</param>
+      <param name="Країна реєстрації бренду">Україна</param>
+      <param name="Серія">SANREMO</param>
+      <param name="Призначення">Змішувачі для ванни</param>
+      <param name="Вид монтажу">Настінний</param>
+      <param name="Керування">Одноважільний</param>
+      <param name="Матеріал">Латунь</param>
+      <param name="Колір">Хром</param>
+      <param name="Тип виливу">Поворотний</param>
       <param name="Термостат">Немає</param>
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.000000</param>
