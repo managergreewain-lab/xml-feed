@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 04:33">
+<yml_catalog date="2026-12-09 05:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -41,7 +41,7 @@
       <id>52145688</id>
       <vendorCode>000020809</vendorCode>
       <categoryId>2718126</categoryId>
-      <price>1035</price>
+      <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH77-BL</name>
       <stock_quantity>1</stock_quantity>
@@ -1031,7 +1031,7 @@
       <id>52117638</id>
       <vendorCode>000013600</vendorCode>
       <categoryId>2712456</categoryId>
-      <price>2000</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ BARTS TB 07423-H36, Шланги TAQ-M1055</name>
       <stock_quantity>1</stock_quantity>
@@ -1049,7 +1049,7 @@
       <id>52145743</id>
       <vendorCode>000013604</vendorCode>
       <categoryId>2712456</categoryId>
-      <price>4090</price>
+      <price>4370</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ BARTS TB 8817-H18, Шланги TAQ-M0855</name>
       <stock_quantity>1</stock_quantity>
@@ -1247,7 +1247,7 @@
       <id>57720673</id>
       <vendorCode>000016707</vendorCode>
       <categoryId>2712456</categoryId>
-      <price>2000</price>
+      <price>2180</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8809-H48</name>
       <stock_quantity>0</stock_quantity>
@@ -2120,7 +2120,7 @@
       <id>55492883</id>
       <vendorCode>000021534</vendorCode>
       <categoryId>2902452</categoryId>
-      <price>2430</price>
+      <price>3075</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ ODISS TO 18601-H52-BL</name>
       <stock_quantity>1</stock_quantity>
@@ -2147,7 +2147,7 @@
       <id>55493843</id>
       <vendorCode>000013598</vendorCode>
       <categoryId>2902452</categoryId>
-      <price>1880</price>
+      <price>2025</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ BARTS TB 07601-H36, Шланги TAQ-M1055</name>
       <stock_quantity>0</stock_quantity>
@@ -2165,7 +2165,7 @@
       <id>55498105</id>
       <vendorCode>000021535</vendorCode>
       <categoryId>2902452</categoryId>
-      <price>2285</price>
+      <price>3075</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ LEXI TL 21601-H57-BL на гайці,Чорний мат.,шланги TAQ-M1055,D35</name>
       <stock_quantity>1</stock_quantity>
@@ -2174,7 +2174,7 @@
       <id>55498141</id>
       <vendorCode>000021359</vendorCode>
       <categoryId>2902452</categoryId>
-      <price>2310</price>
+      <price>2750</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ LEXI TL- 21601-H57 на гайці,Хром,шланги TAQ-M1055,D35</name>
       <stock_quantity>3</stock_quantity>
@@ -2183,7 +2183,7 @@
       <id>55498171</id>
       <vendorCode>000016711</vendorCode>
       <categoryId>2902452</categoryId>
-      <price>2475</price>
+      <price>2750</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ ODISS TO 18601-H52 на гайці,Хром,шланги TAQ-M1055,D35</name>
       <stock_quantity>1</stock_quantity>
@@ -2435,7 +2435,7 @@
       <id>56060988</id>
       <vendorCode>000020841</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>5550</price>
+      <price>5920</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ ODISS TO 18101-H52-BL</name>
       <stock_quantity>1</stock_quantity>
@@ -2462,7 +2462,7 @@
       <id>56062161</id>
       <vendorCode>000014769</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>4350</price>
+      <price>5185</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ SARDINIA TS 08116-H19</name>
       <stock_quantity>1</stock_quantity>
@@ -2624,7 +2624,7 @@
       <id>57127029</id>
       <vendorCode>000013602</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>3390</price>
+      <price>3755</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ BARTS TB 07101-H36</name>
       <stock_quantity>3</stock_quantity>
@@ -2633,7 +2633,7 @@
       <id>57127412</id>
       <vendorCode>000015810</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>4350</price>
+      <price>5035</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ BARTS TB 07116-H36</name>
       <stock_quantity>0</stock_quantity>
@@ -2642,7 +2642,7 @@
       <id>57127469</id>
       <vendorCode>000016706</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>3765</price>
+      <price>4030</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ CORSICA TC 16101-H48</name>
       <stock_quantity>1</stock_quantity>
@@ -2651,7 +2651,7 @@
       <id>57127479</id>
       <vendorCode>000019544</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>3695</price>
+      <price>4225</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ LEXI TL 21101-H57-0</name>
       <stock_quantity>1</stock_quantity>
@@ -2678,7 +2678,7 @@
       <id>57127564</id>
       <vendorCode>000019543</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>4510</price>
+      <price>4970</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ LEXI TL21101A-H57-0</name>
       <stock_quantity>3</stock_quantity>
@@ -2687,7 +2687,7 @@
       <id>57127585</id>
       <vendorCode>000019550</vendorCode>
       <categoryId>2726373</categoryId>
-      <price>3895</price>
+      <price>4680</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ LEXI TL21208-H57-0</name>
       <stock_quantity>3</stock_quantity>
@@ -2795,7 +2795,7 @@
       <id>57744996</id>
       <vendorCode>000019555</vendorCode>
       <categoryId>3018199</categoryId>
-      <price>2720</price>
+      <price>3315</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для душа TOPAZ LEXI TL 21701-H57-0</name>
       <stock_quantity>3</stock_quantity>
@@ -2912,7 +2912,7 @@
       <id>52693779</id>
       <vendorCode>000021000</vendorCode>
       <categoryId>2712469</categoryId>
-      <price>4330</price>
+      <price>4605</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21235-H57A</name>
       <stock_quantity>0</stock_quantity>
@@ -2921,7 +2921,7 @@
       <id>52694442</id>
       <vendorCode>000020999</vendorCode>
       <categoryId>2712469</categoryId>
-      <price>4360</price>
+      <price>5180</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для умивальника TOPAZ LEXI TL 21235-H57A-BL</name>
       <stock_quantity>3</stock_quantity>
@@ -3121,7 +3121,7 @@
       <id>69694140</id>
       <vendorCode>000020239+000020139</vendorCode>
       <categoryId>3376953</categoryId>
-      <price>18050</price>
+      <price>18745</price>
       <currencyId>UAH</currencyId>
       <stock_quantity>0</stock_quantity>
     </offer>
@@ -3137,7 +3137,7 @@
       <id>69701315</id>
       <vendorCode>000020241+000020139</vendorCode>
       <categoryId>3376953</categoryId>
-      <price>16120</price>
+      <price>16815</price>
       <currencyId>UAH</currencyId>
       <stock_quantity>0</stock_quantity>
     </offer>
