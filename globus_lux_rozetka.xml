@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 05:02">
+<yml_catalog date="2026-12-12 06:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -24510,7 +24510,7 @@
     <offer id="25155" available="false">
       <vendorCode>000025155</vendorCode>
       <categoryId>59</categoryId>
-      <price>409</price>
+      <price>397</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка Topaz NF-2201-00</name>
@@ -24553,7 +24553,7 @@
     <offer id="25157" available="false">
       <vendorCode>000025157</vendorCode>
       <categoryId>59</categoryId>
-      <price>407</price>
+      <price>397</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка Topaz NF-2203-00</name>
@@ -24706,7 +24706,7 @@
     <offer id="25164" available="true">
       <vendorCode>000025164</vendorCode>
       <categoryId>59</categoryId>
-      <price>515</price>
+      <price>488</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка Topaz NF-R2222T-00-WHITE</name>
@@ -25787,7 +25787,7 @@
     <offer id="27024" available="false">
       <vendorCode>000027024</vendorCode>
       <categoryId>59</categoryId>
-      <price>449</price>
+      <price>426</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова лійка Topaz NF-2209-00</name>
@@ -28839,7 +28839,7 @@
     <offer id="28923" available="false">
       <vendorCode>000028923</vendorCode>
       <categoryId>11</categoryId>
-      <price>3020</price>
+      <price>2990</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для кухні Globus Lux LAZER Pro GLPR-203SM-GPлатунь Графіт,гофровилив Чорний з душ.насадкою</name>
