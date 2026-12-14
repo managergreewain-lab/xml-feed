@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 10:39">
+<yml_catalog date="2026-12-14 11:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1349,7 +1349,7 @@
       <price>1225</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203S-BG15</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="64174104" available="true">
       <id>64174104</id>
@@ -1691,7 +1691,7 @@
       <price>685</price>
       <currencyId>UAH</currencyId>
       <name>Поличка кутова Globus Lux SS 8499</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="63062557" available="true">
       <id>63062557</id>
@@ -1891,14 +1891,14 @@
       <name>Тримач рушників Globus Lux SQ 9431-3  SUS304</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="60296201" available="false">
+    <offer id="60296201" available="true">
       <id>60296201</id>
       <vendorCode>000019478</vendorCode>
       <categoryId>3181691</categoryId>
       <price>760</price>
       <currencyId>UAH</currencyId>
       <name>Тримач рушників Globus Lux SQ 9431-2  SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="60298195" available="true">
       <id>60298195</id>
