@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 16:33">
+<yml_catalog date="2026-12-14 17:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1538,7 +1538,7 @@
       <price>2060</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux Milano GLM-203LR-10-BB</name>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="64308691" available="false">
       <id>64308691</id>
@@ -1585,14 +1585,14 @@
       <name>Змішувач для кухні Globus Lux LAZER GLLR-0203SB-1-ONIX</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="64309019" available="true">
+    <offer id="64309019" available="false">
       <id>64309019</id>
       <vendorCode>000018461</vendorCode>
       <categoryId>2712456</categoryId>
       <price>2195</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux LAZER GLLR-0203SB</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="64309135" available="false">
       <id>64309135</id>
