@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 11:33">
+<yml_catalog date="2026-12-14 12:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -2962,14 +2962,14 @@
       <name>Змішувач для умивальника Globus Lux SICILIA SBQ-201</name>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="59450363" available="true">
+    <offer id="59450363" available="false">
       <id>59450363</id>
       <vendorCode>000021170</vendorCode>
       <categoryId>2712469</categoryId>
       <price>1500</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для умивальника Globus Lux SICILIA SBQ-201-BB</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="59493872" available="false">
       <id>59493872</id>
@@ -3013,13 +3013,13 @@
       <currencyId>UAH</currencyId>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="69692986" available="true">
+    <offer id="69692986" available="false">
       <id>69692986</id>
       <vendorCode>000024952+000021170</vendorCode>
       <categoryId>3376953</categoryId>
       <price>8810</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="69693034" available="true">
       <id>69693034</id>
@@ -3029,13 +3029,13 @@
       <currencyId>UAH</currencyId>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="69693080" available="true">
+    <offer id="69693080" available="false">
       <id>69693080</id>
       <vendorCode>000021187+000021170</vendorCode>
       <categoryId>3376953</categoryId>
       <price>8130</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="69693097" available="true">
       <id>69693097</id>
