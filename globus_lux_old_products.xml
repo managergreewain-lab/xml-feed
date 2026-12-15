@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 08:33">
+<yml_catalog date="2026-12-15 09:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -694,14 +694,14 @@
       <name>Душова система Globus Lux SMART GLM-305L</name>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="79041542" available="true">
+    <offer id="79041542" available="false">
       <id>79041542</id>
       <vendorCode>000027555</vendorCode>
       <categoryId>2718126</categoryId>
       <price>8385</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux GLM-305N-SMART</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="79041566" available="false">
       <id>79041566</id>
@@ -1027,14 +1027,14 @@
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203S-WW</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="52117638" available="true">
+    <offer id="52117638" available="false">
       <id>52117638</id>
       <vendorCode>000013600</vendorCode>
       <categoryId>2712456</categoryId>
       <price>2190</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ BARTS TB 07423-H36, Шланги TAQ-M1055</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="52145567" available="true">
       <id>52145567</id>
