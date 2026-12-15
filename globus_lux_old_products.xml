@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 12:37">
+<yml_catalog date="2026-12-15 13:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1628,7 +1628,7 @@
       <price>1750</price>
       <currencyId>UAH</currencyId>
       <name>Поличка подвійна Globus Lux SQ9488</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="60294039" available="true">
       <id>60294039</id>
@@ -1691,7 +1691,7 @@
       <price>685</price>
       <currencyId>UAH</currencyId>
       <name>Поличка кутова Globus Lux SS 8499</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="63062557" available="true">
       <id>63062557</id>
@@ -1945,14 +1945,14 @@
       <name>Тримач рушників Globus Lux BS8407 чорний матовий SUS304</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="60297134" available="true">
+    <offer id="60297134" available="false">
       <id>60297134</id>
       <vendorCode>000022214</vendorCode>
       <categoryId>3182927</categoryId>
       <price>672</price>
       <currencyId>UAH</currencyId>
       <name>Планка з гачками Globus Lux BS8435-4 чорна матова SUS304</name>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="60297850" available="false">
       <id>60297850</id>
