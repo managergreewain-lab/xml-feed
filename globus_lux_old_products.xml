@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 14:33">
+<yml_catalog date="2026-12-15 15:35">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -800,7 +800,7 @@
       <price>1225</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203SW</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="52073377" available="true">
       <id>52073377</id>
@@ -1351,14 +1351,14 @@
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203S-BG15</name>
       <stock_quantity>8</stock_quantity>
     </offer>
-    <offer id="64174104" available="false">
+    <offer id="64174104" available="true">
       <id>64174104</id>
       <vendorCode>000024612</vendorCode>
       <categoryId>2712456</categoryId>
       <price>1150</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203S-BEIGE</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="64174114" available="true">
       <id>64174114</id>
@@ -2663,7 +2663,7 @@
       <price>2990</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ LEXI TL 21101-H57-BL</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="57127517" available="true">
       <id>57127517</id>
@@ -2861,7 +2861,7 @@
       <price>3140</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для умивальника Globus Lux Niagara GLN-0201</name>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="52689571" available="false">
       <id>52689571</id>
@@ -2962,14 +2962,14 @@
       <name>Змішувач для умивальника Globus Lux SICILIA SBQ-201</name>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="59450363" available="false">
+    <offer id="59450363" available="true">
       <id>59450363</id>
       <vendorCode>000021170</vendorCode>
       <categoryId>2712469</categoryId>
       <price>1500</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для умивальника Globus Lux SICILIA SBQ-201-BB</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="59493872" available="false">
       <id>59493872</id>
@@ -3013,13 +3013,13 @@
       <currencyId>UAH</currencyId>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="69692986" available="false">
+    <offer id="69692986" available="true">
       <id>69692986</id>
       <vendorCode>000024952+000021170</vendorCode>
       <categoryId>3376953</categoryId>
       <price>8810</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="69693034" available="true">
       <id>69693034</id>
@@ -3029,13 +3029,13 @@
       <currencyId>UAH</currencyId>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="69693080" available="false">
+    <offer id="69693080" available="true">
       <id>69693080</id>
       <vendorCode>000021187+000021170</vendorCode>
       <categoryId>3376953</categoryId>
       <price>8130</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="69693097" available="true">
       <id>69693097</id>
