@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 09:34">
+<yml_catalog date="2026-12-15 10:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -433,14 +433,14 @@
       <name>Душова система вбудована TOPAZ LEXI TLG 21205-H57-BL</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="64318151" available="false">
+    <offer id="64318151" available="true">
       <id>64318151</id>
       <vendorCode>000020236</vendorCode>
       <categoryId>2718126</categoryId>
       <price>10930</price>
       <currencyId>UAH</currencyId>
       <name>Душова система вбудована TOPAZ LEXI TLG 21205-H57</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="66644321" available="false">
       <id>66644321</id>
@@ -1349,7 +1349,7 @@
       <price>1225</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203S-BG15</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="64174104" available="true">
       <id>64174104</id>
@@ -1691,7 +1691,7 @@
       <price>685</price>
       <currencyId>UAH</currencyId>
       <name>Поличка кутова Globus Lux SS 8499</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="63062557" available="true">
       <id>63062557</id>
@@ -2339,7 +2339,7 @@
       <price>2440</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Milano GLM-0102</name>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="52796831" available="true">
       <id>52796831</id>
