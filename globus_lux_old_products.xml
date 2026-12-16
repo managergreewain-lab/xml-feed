@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 11:34">
+<yml_catalog date="2026-12-16 12:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1016,7 +1016,7 @@
       <price>1015</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SN</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="52102905" available="false">
       <id>52102905</id>
@@ -1351,14 +1351,14 @@
       <name>Змішувач для кухні Globus Lux ALPEN SUS-203S-BG15</name>
       <stock_quantity>7</stock_quantity>
     </offer>
-    <offer id="64174104" available="true">
+    <offer id="64174104" available="false">
       <id>64174104</id>
       <vendorCode>000024612</vendorCode>
       <categoryId>2712456</categoryId>
       <price>1150</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203S-BEIGE</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="64174114" available="true">
       <id>64174114</id>
@@ -1484,7 +1484,7 @@
       <price>1225</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SW</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="64288974" available="true">
       <id>64288974</id>
@@ -2375,7 +2375,7 @@
       <price>2915</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Niagara GLN-0208</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="52797559" available="false">
       <id>52797559</id>
