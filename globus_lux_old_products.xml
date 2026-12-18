@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-18 14:33">
+<yml_catalog date="2026-12-18 15:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1729,14 +1729,14 @@
       <name>Дозатор рідкого мила Globus Lux SS8433  SUS304</name>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="60300727" available="true">
+    <offer id="60300727" available="false">
       <id>60300727</id>
       <vendorCode>000021389</vendorCode>
       <categoryId>3181689</categoryId>
       <price>513</price>
       <currencyId>UAH</currencyId>
       <name>Дозатор рідкого мила Globus Lux BS8433 чорний матовий SUS304</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="60309012" available="true">
       <id>60309012</id>
