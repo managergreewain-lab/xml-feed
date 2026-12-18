@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-18 03:34">
+<yml_catalog date="2026-12-18 05:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -113,7 +113,7 @@
       <id>55149361</id>
       <vendorCode>000018400</vendorCode>
       <categoryId>2718126</categoryId>
-      <price>3415</price>
+      <price>2955</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний Globus Lux Queensland GLQU-0110-Q</name>
       <stock_quantity>3</stock_quantity>
@@ -194,7 +194,7 @@
       <id>55152261</id>
       <vendorCode>000014775</vendorCode>
       <categoryId>2718126</categoryId>
-      <price>4120</price>
+      <price>3730</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний TOPAZ SARDINIA TS-G 08735-H20</name>
       <stock_quantity>3</stock_quantity>
