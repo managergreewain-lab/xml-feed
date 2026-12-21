@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 08:02">
+<yml_catalog date="2026-12-21 09:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -127,7 +127,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Йоржик настінний Globus Lux RM1901</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>8</stock_quantity>
       <description><![CDATA[RM 1901 Йоржик настінний Стекло Мат. Globus Lux<br>Тип - Йоржики<br>Тип установки - Настінний (підвісний)<br>Матеріал вироби:<br>- Колба: скло<br>- Фурнітура і ручка: латунь<br>Колір вироби - Матове скло / Хром<br>Габарити (ШхВ): 12 х 34 см<br>Вага - 0.64 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/1142/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/1142/2.jpeg</picture>
@@ -170,7 +170,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Мильниця Globus Lux RM 1201</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[RM 1201 Мильниця скляна матова Globus Lux<br>Кріплення - Шурупи<br>Тип установки - Настінний (підвісний)<br>Комплектація:<br>- Монтажні елементи<br>- Мильниця<br>Габарити (ШхВ): 11.5 х 13.5 см<br>Вага - 0.315 кг<br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/1144/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/1144/2.jpeg</picture>
@@ -8357,7 +8357,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Душова лійка Globus Lux SUS-001PH</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Душова лійка Globus Lux SUS-001PH<br>Матеріал: пластик<br>Колір: нержавіюча сталь/білий]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/17557/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/17557/2.jpeg</picture>
@@ -10743,7 +10743,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для умивальника Globus Lux Laguna GLA-0203MQ</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
       <description><![CDATA[Змішувач для раковини Globus Lux Laguna GLA-0203MQ<br><br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>Змішувач латунний<br>Шланг М10 * 1 / 2″-2шт<br>Кріплення для змішувача - гайка]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/19197/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/19197/2.jpeg</picture>
@@ -24695,7 +24695,7 @@
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для умивальника Globus Lux Koln GLK-0401</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>3</stock_quantity>
       <description><![CDATA[Змішувач для умивальника Globus Lux KOLN GLK-0401<br><br>Нова серія змішувачів KOLN захоплює своїм вишуканим дизайном, при цьому не втрачаючи своєї надійності в якості, <br>Змішувач для умивальника ідеально впишеться в будь-який інтер&apos;єр ванної кімнати.<br>Переваги змішувачів Globus Lux:<br>1 Довговічність і безвідмовність в експлуатації<br>2 Елегантність форм, міцність і надійність<br>3 Висока функціональність<br>4 Використання якісних екологічно чистих матеріалів<br>5 Інноваційні технології виробництва<br>6 Корпус виготовлений з латуні з вмістом міді не менше 70%<br><br>Комплектація:<br>Змішувач латунний<br>Шланг М10 * 1 / 2-2шт<br>Кріплення для змішувача - гайка<br><br>Сантехніка ТМ «Globus Lux» - це німецька якість перевірена роками і завжди великий вибір продукції.]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/25197/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/25197/2.jpeg</picture>
