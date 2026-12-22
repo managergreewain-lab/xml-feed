@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 13:34">
+<yml_catalog date="2026-12-22 14:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -809,7 +809,7 @@
       <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203S</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="52073428" available="false">
       <id>52073428</id>
@@ -1016,7 +1016,7 @@
       <price>1010</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SN</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="52102905" available="false">
       <id>52102905</id>
@@ -1502,7 +1502,7 @@
       <price>1220</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SB</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="64292017" available="false">
       <id>64292017</id>
