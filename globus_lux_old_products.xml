@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 08:33">
+<yml_catalog date="2026-12-22 09:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1610,7 +1610,7 @@
       <price>2975</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні під осмос Globus Lux LAZER GLLR-0111-10- BB</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="60292911" available="false">
       <id>60292911</id>
@@ -2006,7 +2006,7 @@
       <price>400</price>
       <currencyId>UAH</currencyId>
       <name>Планка з гачками Globus Lux SQ 9435-3 SUS304</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="60305764" available="true">
       <id>60305764</id>
