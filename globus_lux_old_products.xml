@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 09:33">
+<yml_catalog date="2026-12-22 10:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -152,7 +152,7 @@
       <price>4305</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний TOPAZ LEXI TL 21106-H57</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="55152160" available="false">
       <id>55152160</id>
@@ -539,7 +539,7 @@
       <price>2640</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux ALPEN S-SH-105</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="78812309" available="true">
       <id>78812309</id>
@@ -557,7 +557,7 @@
       <price>3885</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux ALPEN SBT1-SQ-05-304</name>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="78971272" available="true">
       <id>78971272</id>
@@ -944,7 +944,7 @@
       <price>810</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203S</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="52102567" available="true">
       <id>52102567</id>
@@ -1367,7 +1367,7 @@
       <price>1070</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux ALPEN SBT1-203S-GP</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="64174133" available="true">
       <id>64174133</id>
@@ -1531,14 +1531,14 @@
       <name>Змішувач для кухні Globus Lux Milano GLM-203LR-2-ARENA</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="64308638" available="true">
+    <offer id="64308638" available="false">
       <id>64308638</id>
       <vendorCode>000021852</vendorCode>
       <categoryId>2712456</categoryId>
       <price>2055</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux Milano GLM-203LR-10-BB</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="64308691" available="false">
       <id>64308691</id>
@@ -2339,7 +2339,7 @@
       <price>2435</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Milano GLM-0102</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="52796831" available="true">
       <id>52796831</id>
@@ -2357,7 +2357,7 @@
       <price>3095</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Milano GLM-0208N</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="52796901" available="true">
       <id>52796901</id>
