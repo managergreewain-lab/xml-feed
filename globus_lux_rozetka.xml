@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 15:02">
+<yml_catalog date="2026-12-22 16:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -20282,14 +20282,14 @@
       <param name="Вага брутто (кг.)">0.000000</param>
       <param name="Об&apos;єм (м³)">0.009000</param>
     </offer>
-    <offer id="22207" available="true">
+    <offer id="22207" available="false">
       <vendorCode>000022207</vendorCode>
       <categoryId>30</categoryId>
       <price>427</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Планка з гачками Globus Lux BQ9435-3 чорна матова SUS304</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>0</stock_quantity>
       <description><![CDATA[Планка для рушників з трьома гачками Globus Lux BQ9435-3<br>Країна виробник товару - Китай<br>Тип товару - Аксесуари для ванної кімнати<br>Комплектація:<br>- Монтажні елементи<br>- Планка<br>Тип установки - Настінний (підвісний)<br>Вид - Рушникотримач<br>Кріплення - Шурупи<br>Матеріал виробу - нержавіюча сталь (SUS 304)<br>Колір виробу - Чорний матовий<br><br>Гарантія - 12 місяців офіційної гарантії від виробника]]></description>
       <picture>https://b2b-sklad.com/storage/img/products/22207/1.jpeg</picture>
       <picture>https://b2b-sklad.com/storage/img/products/22207/2.jpeg</picture>
