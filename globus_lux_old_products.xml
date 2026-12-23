@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 11:33">
+<yml_catalog date="2026-12-23 12:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1765,14 +1765,14 @@
       <name>Мильниця Globus Lux SQ 9424 SUS304</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="60298157" available="true">
+    <offer id="60298157" available="false">
       <id>60298157</id>
       <vendorCode>000022210</vendorCode>
       <categoryId>3183390</categoryId>
       <price>525</price>
       <currencyId>UAH</currencyId>
       <name>Мильниця одинарна Globus Lux BQ9408 чорна матова SUS304</name>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="60298166" available="false">
       <id>60298166</id>
