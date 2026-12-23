@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 09:33">
+<yml_catalog date="2026-12-23 10:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -143,7 +143,7 @@
       <price>3960</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний TOPAZ BARTS TB 077106-H36</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="55152150" available="true">
       <id>55152150</id>
@@ -2672,7 +2672,7 @@
       <price>4790</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни TOPAZ LEXI TL 21101A-H57-CW</name>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="57127564" available="true">
       <id>57127564</id>
