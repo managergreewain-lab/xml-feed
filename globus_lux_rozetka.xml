@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 05:02">
+<yml_catalog date="2026-12-25 06:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -1253,7 +1253,7 @@
     <offer id="8757" available="false">
       <vendorCode>000008757</vendorCode>
       <categoryId>11</categoryId>
-      <price>1790</price>
+      <price>1865</price>
       <currencyId>UAH</currencyId>
       <vendor>Globus Lux</vendor>
       <name>Змішувач для кухні Globus Lux QUEENSLAND GLQU-0103S-BIG</name>
@@ -17815,7 +17815,7 @@
     <offer id="21368" available="false">
       <vendorCode>000021368</vendorCode>
       <categoryId>44</categoryId>
-      <price>29135</price>
+      <price>28040</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова система вбудована TOPAZ ODISS TO 08115-H13-BL</name>
@@ -20633,7 +20633,7 @@
     <offer id="22275" available="false">
       <vendorCode>000022275</vendorCode>
       <categoryId>44</categoryId>
-      <price>29135</price>
+      <price>24550</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова система вбудована TOPAZ ODISS TO 08117-L03-BL-TT</name>
@@ -25281,7 +25281,7 @@
     <offer id="26585" available="false">
       <vendorCode>000026585</vendorCode>
       <categoryId>11</categoryId>
-      <price>8340</price>
+      <price>8030</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни вбудований TOPAZ SARDINIA TSG 08202-V-H20-BL- 2 виходи, вилив190мм.Чорний</name>
@@ -28198,7 +28198,7 @@
     <offer id="28672" available="false">
       <vendorCode>000028672</vendorCode>
       <categoryId>44</categoryId>
-      <price>26810</price>
+      <price>24550</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Душова система вбудована TOPAZ ODISS TO 08115-H13-WW</name>
@@ -31205,7 +31205,7 @@
     <offer id="31639" available="false">
       <vendorCode>000031639</vendorCode>
       <categoryId>44</categoryId>
-      <price>7700</price>
+      <price>7370</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни вбудований TOPAZ SARDINIA TSG 08202-200N-BL</name>
@@ -32282,7 +32282,7 @@
     <offer id="32081" available="false">
       <vendorCode>000032081</vendorCode>
       <categoryId>11</categoryId>
-      <price>6985</price>
+      <price>6405</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для ванни вбудований TOPAZ BARTS TBG 07222-H36</name>
