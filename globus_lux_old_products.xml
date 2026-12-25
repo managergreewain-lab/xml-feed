@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 04:33">
+<yml_catalog date="2026-12-25 05:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -410,7 +410,7 @@
       <id>64317947</id>
       <vendorCode>000021368</vendorCode>
       <categoryId>2718126</categoryId>
-      <price>29135</price>
+      <price>28040</price>
       <currencyId>UAH</currencyId>
       <name>Душова система вбудована TOPAZ ODISS TO 08115-H13-BL</name>
       <stock_quantity>1</stock_quantity>
@@ -3073,7 +3073,7 @@
       <id>69693989</id>
       <vendorCode>000022275</vendorCode>
       <categoryId>7192312</categoryId>
-      <price>29135</price>
+      <price>24550</price>
       <currencyId>UAH</currencyId>
       <stock_quantity>2</stock_quantity>
     </offer>
