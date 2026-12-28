@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 14:34">
+<yml_catalog date="2026-12-28 16:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -44,7 +44,7 @@
       <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH77-BL</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="52149829" available="true">
       <id>52149829</id>
@@ -730,14 +730,14 @@
       <name>Йоржик підлоговий Globus Lux SS 8429B  SUS304</name>
       <stock_quantity>10</stock_quantity>
     </offer>
-    <offer id="60294818" available="false">
+    <offer id="60294818" available="true">
       <id>60294818</id>
       <vendorCode>000019472</vendorCode>
       <categoryId>3181692</categoryId>
       <price>860</price>
       <currencyId>UAH</currencyId>
       <name>Йоржик настінний Globus Lux SQ 9429A SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="60297263" available="false">
       <id>60297263</id>
@@ -748,23 +748,23 @@
       <name>Йоржик настінний Globus Lux BS8429A чорний матовий SUS304</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="60298178" available="false">
+    <offer id="60298178" available="true">
       <id>60298178</id>
       <vendorCode>000021199</vendorCode>
       <categoryId>3183391</categoryId>
       <price>553</price>
       <currencyId>UAH</currencyId>
       <name>Тримач для туалетного паперу Globus Lux BQ9410 чорний матовий SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
-    <offer id="60299362" available="false">
+    <offer id="60299362" available="true">
       <id>60299362</id>
       <vendorCode>000019468</vendorCode>
       <categoryId>3183391</categoryId>
       <price>514</price>
       <currencyId>UAH</currencyId>
       <name>Тримач туалетного паперу Globus Lux SQ 9410 SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60300536" available="true">
       <id>60300536</id>
@@ -775,14 +775,14 @@
       <name>Тримач для туалетного паперу Globus Lux BS8410 чорний матовий SUS304</name>
       <stock_quantity>6</stock_quantity>
     </offer>
-    <offer id="60300737" available="false">
+    <offer id="60300737" available="true">
       <id>60300737</id>
       <vendorCode>000018157</vendorCode>
       <categoryId>3183391</categoryId>
       <price>389</price>
       <currencyId>UAH</currencyId>
       <name>Тримач туалетного паперу Globus Lux SS 8410  SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60300756" available="true">
       <id>60300756</id>
@@ -1756,14 +1756,14 @@
       <name>Дозатор рідкого мила Globus Lux SQ 9432 SUS304</name>
       <stock_quantity>2</stock_quantity>
     </offer>
-    <offer id="60298146" available="false">
+    <offer id="60298146" available="true">
       <id>60298146</id>
       <vendorCode>000019471</vendorCode>
       <categoryId>3183390</categoryId>
       <price>569</price>
       <currencyId>UAH</currencyId>
       <name>Мильниця Globus Lux SQ 9424 SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="60298157" available="false">
       <id>60298157</id>
@@ -1954,14 +1954,14 @@
       <name>Планка з гачками Globus Lux BS8435-4 чорна матова SUS304</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="60297850" available="false">
+    <offer id="60297850" available="true">
       <id>60297850</id>
       <vendorCode>000019460</vendorCode>
       <categoryId>3182927</categoryId>
       <price>704</price>
       <currencyId>UAH</currencyId>
       <name>Планка з  гачками Globus Lux SS8435-4  SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60298093" available="false">
       <id>60298093</id>
@@ -1981,23 +1981,23 @@
       <name>Планка з гачками Globus Lux SQ 9435-4 SUS304</name>
       <stock_quantity>7</stock_quantity>
     </offer>
-    <offer id="60298313" available="false">
+    <offer id="60298313" available="true">
       <id>60298313</id>
       <vendorCode>000021198</vendorCode>
       <categoryId>3182927</categoryId>
       <price>569</price>
       <currencyId>UAH</currencyId>
       <name>Планка з  гачками Globus Lux BQ9435-4 чорна матова SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
-    <offer id="60299330" available="false">
+    <offer id="60299330" available="true">
       <id>60299330</id>
       <vendorCode>000019459</vendorCode>
       <categoryId>3182927</categoryId>
       <price>541</price>
       <currencyId>UAH</currencyId>
       <name>Планка з гачками Globus Lux SS8435-3  -SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60305670" available="true">
       <id>60305670</id>
@@ -2026,32 +2026,32 @@
       <name>Гачок подвійний Globus Lux BQ9412 чорний матовий SUS304</name>
       <stock_quantity>7</stock_quantity>
     </offer>
-    <offer id="60306954" available="false">
+    <offer id="60306954" available="true">
       <id>60306954</id>
       <vendorCode>000021193</vendorCode>
       <categoryId>3183459</categoryId>
       <price>288</price>
       <currencyId>UAH</currencyId>
       <name>Гачок подвійний Globus Lux BS8415 чорний матовий SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
-    <offer id="60306992" available="false">
+    <offer id="60306992" available="true">
       <id>60306992</id>
       <vendorCode>000018159</vendorCode>
       <categoryId>3183459</categoryId>
       <price>284</price>
       <currencyId>UAH</currencyId>
       <name>Гачок подвійний Globus Lux SS 8415  SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>100</stock_quantity>
     </offer>
-    <offer id="60307014" available="false">
+    <offer id="60307014" available="true">
       <id>60307014</id>
       <vendorCode>000019470</vendorCode>
       <categoryId>3183459</categoryId>
       <price>323</price>
       <currencyId>UAH</currencyId>
       <name>Гачок подвійний Globus Lux SQ 9412</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="60307050" available="true">
       <id>60307050</id>
@@ -2062,14 +2062,14 @@
       <name>Гачок одинарний Globus Lux SQ9411</name>
       <stock_quantity>4</stock_quantity>
     </offer>
-    <offer id="60308993" available="false">
+    <offer id="60308993" available="true">
       <id>60308993</id>
       <vendorCode>000018158</vendorCode>
       <categoryId>3183459</categoryId>
       <price>222</price>
       <currencyId>UAH</currencyId>
       <name>Гачок одинарний Globus Lux SS 8411  SUS304</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="55455864" available="true">
       <id>55455864</id>
@@ -2348,7 +2348,7 @@
       <price>3095</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Milano GLM-0208</name>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="52796870" available="true">
       <id>52796870</id>
