@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 08:34">
+<yml_catalog date="2026-12-28 09:38">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -2521,14 +2521,14 @@
       <name>Змішувач для ванни Globus Lux MAIN SM-102N</name>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="56074425" available="false">
+    <offer id="56074425" available="true">
       <id>56074425</id>
       <vendorCode>000019192</vendorCode>
       <categoryId>2726373</categoryId>
       <price>3375</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для ванни Globus Lux Milano GLM-0102N</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="56076308" available="false">
       <id>56076308</id>
