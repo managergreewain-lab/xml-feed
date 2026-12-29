@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 08:33">
+<yml_catalog date="2026-12-29 09:33">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -143,7 +143,7 @@
       <price>3960</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний TOPAZ BARTS TB 077106-H36</name>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>50</stock_quantity>
     </offer>
     <offer id="55152150" available="true">
       <id>55152150</id>
@@ -170,7 +170,7 @@
       <price>4460</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач гігієнічний TOPAZ ODISS TO 18106-H52</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>100</stock_quantity>
     </offer>
     <offer id="55152240" available="false">
       <id>55152240</id>
@@ -262,14 +262,14 @@
       <name>Душова система Globus Lux ONTARIO GLO-0005</name>
       <stock_quantity>0</stock_quantity>
     </offer>
-    <offer id="57579195" available="false">
+    <offer id="57579195" available="true">
       <id>57579195</id>
       <vendorCode>000010148</vendorCode>
       <categoryId>2718126</categoryId>
       <price>4690</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux QUEENSLAND GLQU-0077</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="57579234" available="false">
       <id>57579234</id>
@@ -305,7 +305,7 @@
       <price>2870</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux ALPEN SUS-SH-05</name>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="59568972" available="true">
       <id>59568972</id>
@@ -350,7 +350,7 @@
       <price>6660</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux SICILIA VAN-SBQ-SH-04-BB</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="64316516" available="true">
       <id>64316516</id>
@@ -647,7 +647,7 @@
       <price>7405</price>
       <currencyId>UAH</currencyId>
       <name>Душова система Globus Lux VAN-DS0026 Milano Лійка.Тропік30*30см нерж з виливом латунь-Штанга H=135см</name>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="79013926" available="false">
       <id>79013926</id>
@@ -809,7 +809,7 @@
       <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203S</name>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>100</stock_quantity>
     </offer>
     <offer id="52073428" available="false">
       <id>52073428</id>
@@ -1052,7 +1052,7 @@
       <price>4380</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ BARTS TB 8817-H18, Шланги TAQ-M0855</name>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="52226417" available="true">
       <id>52226417</id>
@@ -1243,14 +1243,14 @@
       <name>Змішувач для кухні під осмос Globus Lux LAZER GLLR-0444-8-STSTEEL</name>
       <stock_quantity>1</stock_quantity>
     </offer>
-    <offer id="57720673" available="false">
+    <offer id="57720673" available="true">
       <id>57720673</id>
       <vendorCode>000016707</vendorCode>
       <categoryId>2712456</categoryId>
       <price>2185</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні TOPAZ CORSICA TC 8809-H48</name>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="57735927" available="true">
       <id>57735927</id>
@@ -2150,7 +2150,7 @@
       <price>2030</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для біде TOPAZ BARTS TB 07601-H36, Шланги TAQ-M1055</name>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="55493856" available="true">
       <id>55493856</id>
@@ -3035,7 +3035,7 @@
       <categoryId>3376953</categoryId>
       <price>8115</price>
       <currencyId>UAH</currencyId>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="69693097" available="true">
       <id>69693097</id>
