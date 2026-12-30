@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 08:33">
+<yml_catalog date="2026-12-30 10:34">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -44,7 +44,7 @@
       <price>995</price>
       <currencyId>UAH</currencyId>
       <name>Душова гігієнічна стоп-лійка TOPAZ SH77-BL</name>
-      <stock_quantity>50</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="52149829" available="true">
       <id>52149829</id>
@@ -1502,7 +1502,7 @@
       <price>1220</price>
       <currencyId>UAH</currencyId>
       <name>Змішувач для кухні Globus Lux WIEN SUS2-203SB</name>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="64292017" available="false">
       <id>64292017</id>
