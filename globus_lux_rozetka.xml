@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-31 05:02">
+<yml_catalog date="2026-12-31 06:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -17176,7 +17176,7 @@
     <offer id="21246" available="false">
       <vendorCode>000021246</vendorCode>
       <categoryId>30</categoryId>
-      <price>559</price>
+      <price>584</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Гачок TOPAZ TKB 9915-BL чорний</name>
@@ -17218,7 +17218,7 @@
     <offer id="21248" available="false">
       <vendorCode>000021248</vendorCode>
       <categoryId>30</categoryId>
-      <price>845</price>
+      <price>875</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Стакан одинарний TOPAZ  TКВ 9921A-BL чорний</name>
@@ -17261,7 +17261,7 @@
     <offer id="21250" available="true">
       <vendorCode>000021250</vendorCode>
       <categoryId>30</categoryId>
-      <price>691</price>
+      <price>765</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Гачок подвійний TOPAZ TКВ 9925-BL чорний</name>
