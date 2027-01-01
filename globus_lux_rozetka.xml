@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01 05:02">
+<yml_catalog date="2027-01-01 06:02">
 <shop>
   <currencies>
     <currency id="UAH" rate="1"/>
@@ -3238,7 +3238,7 @@
     <offer id="12230" available="true">
       <vendorCode>000012230</vendorCode>
       <categoryId>11</categoryId>
-      <price>2365</price>
+      <price>2410</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB 07202-H36, Шланги TAQ-M1055</name>
@@ -6379,7 +6379,7 @@
     <offer id="15532" available="false">
       <vendorCode>000015532</vendorCode>
       <categoryId>11</categoryId>
-      <price>2135</price>
+      <price>2175</price>
       <currencyId>UAH</currencyId>
       <vendor>TOPAZ</vendor>
       <name>Змішувач для умивальника TOPAZ BARTS TB 07201-H36 висота H-130мм ,шланги TAQ-M1055,D35</name>
